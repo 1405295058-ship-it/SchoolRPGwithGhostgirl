@@ -34,10 +34,14 @@
 											"Forecourt":{},
 												
 											"TeachingAreaGF":{},
-											
+																					
 											"BoyAccommodationGF":{},
+																					
+											"CenterCampus":{},
 											
-											"CenterCampus":{}
+											"MainMenu":{},
+											
+											"Home_player_room":{},
 										},
 										
 									"cg_played_once":{}

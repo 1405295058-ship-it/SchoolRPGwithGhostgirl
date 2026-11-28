@@ -52,7 +52,7 @@ func get_save_time(slot_id:String)->String:
 
 func start_new_game():
 	get_new_game_data()
-	call_manager()
+	call_manager(true)
 	
 func load_game(slot_id:String):
 	print("开始加载")
@@ -65,24 +65,27 @@ func load_game(slot_id:String):
 func get_new_game_data():
 	save_data = read_json_file("res://SaveData/NewGameData.json")
 
-func call_manager():
+func call_manager(is_new_game:= false):
 	print("开始call manager")
 	QuestManager.load_save_data(save_data)
-	GameStateManager.load_save_data(save_data)
+	NewGamestateManager.load_save_data(save_data)
 	TimeManager.load_save_data(save_data)
 	DailyRoutineManager.load_save_data(save_data)
 	InventoryManager.load_save_data(save_data)
 	DialogBox.load_save_data(save_data)
-	set_up_scene(save_data)
+	set_up_scene(save_data, is_new_game)
 	
-func set_up_scene(save_data:Dictionary):
+func set_up_scene(save_data:Dictionary,is_new_game:=false):
 	print("开始set up cg")
 	await FadeLayer.fade_out(3)
 	interapt_cg()
 	await SceneManager.load_save_data(save_data)
+	if is_new_game:
+		EventBus.a_quest_state_finished.emit("开学", "1")
 	await FadeLayer.fade_in(3)
 	
 	NormalStateUi.refresh_after_load()
+	
 	
 	print("加载场景最后 CG 状态：", NormalStateUi.is_cg_playing)
 	
@@ -96,8 +99,8 @@ func save_game_to_slot(slot_id:String):
 		"can_load" : true,
 		"save_time":Time.get_datetime_string_from_system(false, true),
 		"quest_manager" : QuestManager.get_save_data(),
-		"gamestate_manager" : GameStateManager.get_save_data(),
 		"time_manager" : TimeManager.get_save_data(),
+		"gamestate_manager" : NewGamestateManager.get_save_data(),
 		"daily_routine_manager": DailyRoutineManager.get_save_data(),
 		"inventory_manager": InventoryManager.get_save_data(),
 		"scene_manager": SceneManager.get_save_data(),

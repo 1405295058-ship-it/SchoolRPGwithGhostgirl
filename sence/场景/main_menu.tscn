@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://dkd124sv56cj4" path="res://art/校门和1层/室内假光.png" id="8_ht236"]
 [ext_resource type="Texture2D" uid="uid://dfe1nqdh7mvst" path="res://art/主菜单/标题.png" id="9_hbh78"]
 [ext_resource type="PackedScene" uid="uid://ccqxf2bucy3l0" path="res://sence/tscn的文件/main_menu_ui.tscn" id="10_1t7fq"]
+[ext_resource type="Texture2D" uid="uid://chs7kqfi74c3r" path="res://art/女主之光.png" id="10_evj56"]
 
 [sub_resource type="Animation" id="Animation_ht236"]
 length = 0.001
@@ -53,7 +54,7 @@ tracks/2/keys = {
 [sub_resource type="Animation" id="Animation_jf5t6"]
 resource_name = "Start_Animation"
 length = 60.0
-loop_mode = 2
+loop_mode = 1
 tracks/0/type = "method"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -61,12 +62,9 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.13333334, 0.19999999, 1.0666667, 1.8),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"times": PackedFloat32Array(0.13333334, 0.19999999, 1.0666667, 1.8, 2.5333333, 4.1, 59),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
 "values": [{
-"args": [0.0],
-"method": &"cg_fade_out"
-}, {
 "args": [],
 "method": &"switch_to_cg_camera"
 }, {
@@ -78,6 +76,15 @@ tracks/0/keys = {
 }, {
 "args": [1.5],
 "method": &"cg_fade_in"
+}, {
+"args": ["Main_menu_Start_sound"],
+"method": &"play_sfx"
+}, {
+"args": ["Before_Fade", 0, true],
+"method": &"play_cg_music"
+}, {
+"args": [1.0],
+"method": &"cg_fade_out"
 }]
 }
 tracks/1/type = "method"
@@ -139,10 +146,10 @@ tracks/5/path = NodePath("../CanvasLayer/MainMenuUI:modulate")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0, 3.8, 5.233333),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0, 3.8, 5.233333, 59.086445),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
-"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ht236"]
@@ -705,10 +712,11 @@ range_layer_max = 10
 texture = ExtResource("8_ht236")
 
 [node name="PointLight2D6" type="PointLight2D" parent="CanvasLayer" unique_id=965249196]
-position = Vector2(366, -1768.0001)
-scale = Vector2(0.36160713, 0.65)
+position = Vector2(368.00006, -1777.819)
+rotation = 4.712389
+scale = Vector2(0.5978364, 0.7144204)
 color = Color(0.48136026, 0.7186213, 0.95587224, 1)
-texture = ExtResource("8_ht236")
+texture = ExtResource("10_evj56")
 
 [node name="MainMenuUI" parent="CanvasLayer" unique_id=2028684775 instance=ExtResource("10_1t7fq")]
 modulate = Color(1, 1, 1, 0)

@@ -23,7 +23,6 @@ config/icon="res://icon.svg"
 
 DialogBox="*res://sence/tscn的文件/dialog_box.tscn"
 QuestManager="*res://script/Core/QuestManager.gd"
-GameStateManager="*res://script/Core/GameStateManager.gd"
 SceneManager="*res://script/SceneManager.gd"
 NormalStateUi="*res://sence/tscn的文件/HeadUpUI.tscn"
 TimeManager="*res://script/Time/TimeManager.gd"
@@ -37,6 +36,8 @@ InventoryManager="*res://Inventory/Manager/inventory_manager.gd"
 InventoryDropManager="*res://Inventory/inventory_drop_manager.gd"
 UserUi="*res://sence/tscn的文件/user_ui.tscn"
 SaveManager="*uid://d2ci5nxfh01s2"
+NewGamestateManager="*uid://b5tdrjyxrx2ng"
+AudioManager="*uid://dsetwm4u5p3a5"
 
 [display]
 

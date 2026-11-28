@@ -110,4 +110,32 @@ func refresh_quest_hint() -> void:
 	$QuestHintMarker.update_hint_mark(quest_status)
 
 func apply_world_change(change:Dictionary):
-	pass
+	if change.has("position"):
+		var position = Vector2(change["position"][0],change["position"][1])
+		global_position = position
+		
+		if change.has("visible"):
+			visible = change["visible"]
+		
+		if change.has("facing_dir"):
+				var face_dir_vector = Vector2(change["facing_dir"][0],change["facing_dir"][1])
+				face_dir = face_dir_vector
+				
+	if change.has("following"):	
+		if change["following"]["enable"]:
+				
+			var data:Dictionary ={
+				"follow_group":change["following"]["target_group"],
+				"target_ID":change["following"]["target_ID"]
+				}
+			change_npc_state("following",data)	
+		else:
+			var data = {}
+			change_npc_state("idle",data)
+#var data:Dictionary ={
+#			"follow_group":target_group,
+#			"target_ID":target_ID
+#			}
+#			obj.change_npc_state("following",data)"enable":true,
+#														"target_ID":"player",
+#														"target_group":"player"		

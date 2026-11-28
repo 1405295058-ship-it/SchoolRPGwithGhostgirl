@@ -15,7 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://dxr55bosrqo4x" path="res://art/UI/任务书贴.png" id="12_m43yq"]
 [ext_resource type="Texture2D" uid="uid://b23pfgxwq8n8u" path="res://art/UI/Settingsline.png" id="12_slen8"]
 [ext_resource type="Texture2D" uid="uid://p4dlihf8b1c" path="res://art/UI/settingTagButton.png" id="13_a778r"]
-[ext_resource type="Script" uid="uid://bvyskqdr0mtk4" path="res://sence/tscn的文件/SettingsUi.gd" id="13_oqe3t"]
+[ext_resource type="Script" uid="uid://bvyskqdr0mtk4" path="res://script/SettingsUi.gd" id="13_oqe3t"]
 [ext_resource type="Texture2D" uid="uid://cvakwuk7c2hyp" path="res://art/UI/背包书贴.png" id="13_vyjxb"]
 [ext_resource type="Texture2D" uid="uid://b862j3y8d04v2" path="res://art/UI/关系书贴.png" id="14_8akce"]
 [ext_resource type="PackedScene" uid="uid://da2vjdyki6b4i" path="res://sence/需要path的/save_slot.tscn" id="15_kw8jc"]

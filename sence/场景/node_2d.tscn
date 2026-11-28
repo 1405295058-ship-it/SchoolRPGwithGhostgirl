@@ -928,7 +928,7 @@ position = Vector2(7754, 718)
 ID = "Table_3"
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=809311728]
-position = Vector2(1319, -1105)
+position = Vector2(-575, 1608)
 
 [node name="CheckPlayerArea" parent="." unique_id=687199203 instance=ExtResource("42_1dbik")]
 position = Vector2(-6385, -4977)
@@ -1036,7 +1036,7 @@ shape = SubResource("RectangleShape2D_u5gu7")
 position = Vector2(-105, -421)
 
 [node name="ProgressBlocker4" parent="." unique_id=1221306220 instance=ExtResource("51_lovux")]
-position = Vector2(-2057, 1328)
+position = Vector2(-2038, 1338)
 ID = "Forecourt_center_blocker1"
 enabled = true
 
@@ -1062,7 +1062,7 @@ position = Vector2(-19, -102)
 shape = SubResource("RectangleShape2D_7abug")
 
 [node name="ProgressBlocker6" parent="." unique_id=388823237 instance=ExtResource("51_lovux")]
-position = Vector2(-2580, -408)
+position = Vector2(-2568, -385)
 ID = "Forecourt_center_blocker2"
 
 [node name="CollisionShape2D" parent="ProgressBlocker6/TriggerArea" parent_id_path=PackedInt32Array(388823237, 911507852) index="0" unique_id=514485377]

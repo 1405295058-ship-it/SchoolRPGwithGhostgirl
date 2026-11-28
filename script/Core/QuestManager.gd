@@ -134,6 +134,7 @@ func update_quest_state(quest_name):
 	print("update_quest_state:", quest_name, " status:", quest_progress_data[quest_name]["quest_progress_status"])
 	#这个是激活任务的
 	var quest_state_str = ""
+	
 	if quest_progress_data [quest_name]["quest_progress_status"] == quest_progress_status.unlock:
 		quest_progress_data [quest_name]["quest_progress_status"] = quest_progress_status.active
 		quest_state_str = str(quest_progress_data[quest_name]["current_state"])
@@ -236,7 +237,7 @@ func is_npc_related_objective_time_available(quest_name:String,npc_id:String)-> 
 	return true		
 
 func is_quest_time_condition_available(quest_name:String)->bool:
-	return QuestConditionChecker.is_quest_time_condition_available(quest_name, quest_data, quest_progress_data)
+	return QuestConditionChecker.is_quest_time_condition_available(quest_name, quest_progress_data, quest_data)
 
 func can_progress_objective(quest_name:String,objective:Dictionary):
 	return QuestConditionChecker.can_progress_objective(quest_name,objective,quest_progress_data,quest_data)

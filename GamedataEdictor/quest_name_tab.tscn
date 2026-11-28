@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bdb6n1fqjcrah"]
+
+[node name="QuestNameTab" type="Control" unique_id=925205974]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="." unique_id=1669434666]
+layout_mode = 0
+offset_right = 247.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 64
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=951205662]
+layout_mode = 0
+offset_right = 246.0
+offset_bottom = 96.0
+theme_override_font_sizes/font_size = 64
+text = "开学"

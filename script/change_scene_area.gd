@@ -34,4 +34,8 @@ func on_call_this_change_scene_area(area_id:String,action:bool,warning_dialog_ch
 	is_enable = action
 	if warning_dialog_change.size() > 0:
 		warning_dialog = warning_dialog_change
+
+func apply_world_change(change:Dictionary):
+	if change.has("enable"):
+		is_enable = change["enable"]
 	

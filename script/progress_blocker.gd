@@ -3,6 +3,8 @@ extends Node2D
 @export var ID:String   #SceneName_PlaceDescription_Number
 @export var enabled := false
 
+
+
 @onready var trigger_area = $TriggerArea
 @onready var collision_area =$CollisionArea
 
@@ -15,30 +17,40 @@ extends Node2D
 ]
 
 func _ready() -> void:
-	EventBus.call_this_progress_blocker.connect(on_call_blocker)
-	on_call_blocker(ID,enabled,[])
-func on_call_blocker(blocker_id:String, action:bool,warning_dialog_change:Array):
-	if not ID == blocker_id:
-		return
-	if warning_dialog_change.size() >0 :
-		warning_dialog = warning_dialog_change	
-	if action:
+	add_to_group("ProgressBlocker")
+	if enabled:
 		active_the_blocker()
 	else:
 		disable_the_blocker()
-
-
 func active_the_blocker():
 	enabled = true
 	$CollisionArea/CollisionShape2D.disabled = false
-	trigger_area.monitoring = true
 func disable_the_blocker():
 	enabled = false
 	$CollisionArea/CollisionShape2D.disabled = true
-	trigger_area.monitoring = false
 
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
+	if not enabled:
+		return
 	if body.is_in_group("player"):
 		DialogBox.start_dialog([], warning_dialog)
+
+func apply_world_change(change:Dictionary):
+	if change.has("warning_dialog_change"):
+		warning_dialog = change["warning_dialog_change"]
+	if change.has("enable"):
+		var action = change["enable"]
+		if action:
+			active_the_blocker()
+		else:
+			disable_the_blocker()
+#"warning_dialog_change":[
+#																	{
+#																		"speaker":"player",
+#																		"text": "Mike在门口，要不要去和他打个招呼？",
+#																		"emotion": "normal"
+#																	}
+#																],
+#										"enable": true

@@ -9,8 +9,11 @@ func set_up_resolver(world_state_data:Dictionary, event_state_data:Dictionary)->
 	event_state = event_state_data.duplicate()
 
 func on_quest_stage_entered(quest_name:String, state_num:String):
+	
 	var change_state_record = resolve_change_state(quest_name, state_num)
 	var action_state_record = resolve_action_state(quest_name, state_num)
+	
+
 	
 	return {
 		"world_change":change_state_record,

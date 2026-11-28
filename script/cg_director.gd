@@ -32,7 +32,10 @@ func play_animation(anim_name: String, is_play_once_only := false):
 		return
 
 	print("CG 准备播放：", anim_name, "，节点：", get_path())
-
+	
+	if anim_name == "Start_Animation":
+		FadeLayer.set_black_screen()
+	
 	animation_player.play(anim_name)
 	animation_player.advance(0.0)
 
@@ -154,3 +157,25 @@ func interrupt_cg(anim_name) -> void:
 	is_skipping = false
 
 	EventBus.end_play_cg.emit(anim_name)
+
+func apply_world_change(change:Dictionary):
+	if change.has("play_animation"):
+		var anim_name = change["play_animation"].get("anim_name","")
+		play_animation(anim_name, true)
+
+func play_cg_music(music_name:String,priority:int,loop:bool):
+	AudioManager.request_music(music_name,priority,loop)
+		
+func play_sfx(sound_name:String):
+	AudioManager.play_sfx(sound_name)
+#{
+#							"scene": ["Home_player_room"],
+#							"group":"CGDirector",
+#							"action": {
+#								
+#										"play_animation":
+#												{
+#													"anim_name":"intro_0"
+#												}
+#									}
+#								},

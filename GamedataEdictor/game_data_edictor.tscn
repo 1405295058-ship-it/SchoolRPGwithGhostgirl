@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bdg3m6ievwgb7"]
+
+[ext_resource type="Texture2D" uid="uid://djr3fmayndssy" path="res://art/UI/书壳背景.png" id="1_5m872"]
+
+[node name="GameDataEdictor" type="Control" unique_id=541873826]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1856919933]
+layout_mode = 0
+offset_left = 11.0
+offset_top = -594.0
+offset_right = 2571.0
+offset_bottom = 1966.0
+texture = ExtResource("1_5m872")
+
+[node name="QuestDataButton" type="Button" parent="." unique_id=12682196]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 110.0
+offset_right = 656.0
+offset_bottom = 319.0
+theme_override_font_sizes/font_size = 64
+text = "quest data"
+
+[node name="Control" type="Control" parent="." unique_id=901830868]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Control" unique_id=1314327685]
+layout_mode = 0
+offset_left = 790.0
+offset_top = 20.0
+offset_right = 1141.0
+offset_bottom = 1446.0
+
+[node name="ScrollContainer2" type="ScrollContainer" parent="Control" unique_id=885493960]
+layout_mode = 0
+offset_left = 1401.0
+offset_right = 2467.0
+offset_bottom = 1416.0

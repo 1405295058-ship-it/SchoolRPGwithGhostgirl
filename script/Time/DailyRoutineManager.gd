@@ -162,7 +162,7 @@ func end_class():
 		disapear_position.y += gap
 		npc.global_position = disapear_position
 	EventBus.class_end.emit()	
-	GameStateManager.refresh_scene_state()
+	NewGamestateManager.refresh_scene_state()
 	await FadeLayer.fade_in(1)
 	go_next_step()
 	

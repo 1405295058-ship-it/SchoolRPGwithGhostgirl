@@ -25,6 +25,7 @@ func _ready():
 	find_canvas_modulate()
 	EnvironmentLayer.register_canvas_modulate(canvas_modulate)
 	SceneManager.continue_pending_cg()
+	
 func set_up_player_in_spawn():
 	var spawn_id = SceneManager.next_spawn_id
 	var should_face_dir = SceneManager.enter_animation_facing_dir

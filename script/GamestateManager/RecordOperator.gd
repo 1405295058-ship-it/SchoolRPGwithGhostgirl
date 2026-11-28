@@ -8,7 +8,11 @@ var current_changed_record : ={
 											
 	"BoyAccommodationGF":{},
 											
-	"CenterCampus":{}
+	"CenterCampus":{},
+	
+	"MainMenu":{},
+	
+	"Home_player_room":{},
 }
 
 var actions_to_execute := []
@@ -16,25 +20,29 @@ var actions_to_execute := []
 var completed_action := []
 
 
+
 func set_up_operator(record:Dictionary):
 	current_changed_record = record
 
 
-func resolve_record(scene_id:String, day_period:String, week_period:String)->Array:
+func resolve_record(scene_id:String, week_period:String, day_period:String)->Array:
+	
+	if not current_changed_record.has(scene_id):
+		push_error("此scene 不存在：",scene_id)
+		return []
+		
+		
 	var current_scene_record = current_changed_record.get(scene_id,{})
 	var record_changes:Array = []
 	
-	if current_scene_record.is_empty():
-		push_error("此scene不存在", scene_id)
-		return []
 	
-	for key in current_changed_record[scene_id]:
+	for key in current_scene_record:
 		var object_changes = current_scene_record[key].get("entries",[])
 		var object_group = current_scene_record[key].get("group","")
 		
 		for change in object_changes:
 			if change.has("time_condition"):
-				if not is_time_available(change, day_period, week_period):
+				if not is_time_available(change, week_period, day_period):
 					continue
 			
 			record_changes.append(
@@ -45,17 +53,42 @@ func resolve_record(scene_id:String, day_period:String, week_period:String)->Arr
 				}
 			)
 	return record_changes	
+
+func apply_event(scene_id:String, week_period:String, day_period:String)->Array:
+	var should_apply_action := []
+	for action in actions_to_execute:
+		if scene_id not in action.get("scene", []):
+				continue
 		
+		if not is_time_available(action, week_period, day_period):
+			continue
+		
+		should_apply_action.append({
+					"object_ID": action["object_ID"],
+					"group": action["group"],
+					"change": action["action"].duplicate(true)
+				})
+		
+		register_to_complete_action(action)
+		
+	return should_apply_action	
+		
+		
+				
 			
-func is_time_available(change:Dictionary, day_period:String, week_period:String)->bool:			
+func is_time_available(change:Dictionary,  week_period:String, day_period:String)->bool:		
+	if not change.has("time_condition"):
+		return true
+		
 	var day_period_required:Array = change["time_condition"].get("day_period",[day_period])
 	var week_period_required:Array= change["time_condition"].get("week_period",[week_period])
+	
 	if not day_period_required.has(day_period) or not week_period_required.has(week_period):
 		return false		
 		
 	return true		
 #仅仅写入world_change
-func write_record(quest_world_changes: Dictionary) -> void:
+func write_record(quest_world_changes: Dictionary, quest_name: String) -> void:
 	var world_changes: Array = quest_world_changes.get("world_change", [])
 	
 	for change in world_changes:
@@ -79,11 +112,37 @@ func write_record(quest_world_changes: Dictionary) -> void:
 			var entries: Array = (
 				current_changed_record[scene_id][object_id]["entries"]
 			)
-
+			
 			entries.append({
+				"quest_name": quest_name,
+				"temporary_scope": change.get("temporary_scope", "none"),
 				"time_condition": change.get("time_condition", {}).duplicate(true),
 				"change": change["change"].duplicate(true)
 			})
+			
+func clear_temporary_changes(
+	quest_name: String,
+	scope: String
+) -> void:
+
+	for scene_id in current_changed_record:
+		var scene_record: Dictionary = current_changed_record[scene_id]
+
+		for object_id in scene_record.keys():
+			var entries: Array = scene_record[object_id]["entries"]
+
+			for i in range(entries.size() - 1, -1, -1):
+				var entry: Dictionary = entries[i]
+
+				if (
+					entry.get("quest_name", "") == quest_name
+					and entry.get("temporary_scope", "none") == scope
+				):
+					entries.remove_at(i)
+
+			# 如果这个对象已经没有任何修改，就删除空记录
+			if entries.is_empty():
+				scene_record.erase(object_id)
 #注册action
 func register_event(quest_world_changes:Dictionary):
 	var event_changes: Array = quest_world_changes.get("event_change", [])
@@ -91,6 +150,7 @@ func register_event(quest_world_changes:Dictionary):
 	for event in event_changes:
 		actions_to_execute.append(event.duplicate(true))
 		
+		print("写入event")
 func register_to_complete_action(action: Dictionary) -> void:
 	# 重复收到完成通知，不重复登记。
 	if is_action_completed(action):
