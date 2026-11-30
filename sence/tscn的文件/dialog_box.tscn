@@ -6,18 +6,6 @@
 [ext_resource type="Texture2D" uid="uid://dgvimt6wu7nbl" path="res://art/face/女主normal.png" id="4_aghym"]
 [ext_resource type="Texture2D" uid="uid://dib8rmpthcmq8" path="res://art/UI/继续对话.png" id="5_05lse"]
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_it5w8"]
-content_margin_left = 435.0
-content_margin_top = 109.0
-content_margin_right = 44.0
-content_margin_bottom = 200.0
-texture = ExtResource("3_4bm68")
-texture_margin_top = 6.0
-texture_margin_right = 6.0
-texture_margin_bottom = 12.0
-expand_margin_left = 5.0
-expand_margin_right = 48.0
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rkunf"]
 bg_color = Color(0.26293314, 0.2629322, 0.26293242, 0.09019608)
 
@@ -55,10 +43,10 @@ tracks/0/path = NodePath("Content:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(-0.033333335, 0, 0.19999999, 0.20666666),
-"transitions": PackedFloat32Array(1, 1, 1, 1),
+"times": PackedFloat32Array(0, 0.23333333),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(-1032.5, 800.001), Vector2(-1032.5, 800), Vector2(-1032.5, 9.167), Vector2(-1032.5, -10)]
+"values": [Vector2(-1038, 789), Vector2(-1038, 168.16998)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4bm68"]
@@ -69,8 +57,6 @@ _data = {
 
 [node name="DialogBox" type="CanvasLayer" unique_id=2098033609]
 process_mode = 3
-scale = Vector2(1.2, 1.2)
-transform = Transform2D(1.2, 0, 0, 1.2, 0, 0)
 script = ExtResource("1_rkunf")
 character_face_database_path = "res://QuestResources/Dialog/Character_face_database.json"
 
@@ -83,34 +69,42 @@ anchor_bottom = 0.5
 offset_left = -2312.5
 offset_top = -710.8333
 offset_right = 87.5
-offset_bottom = 89.16852
+offset_bottom = 89.168396
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.5, 1.5)
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)
 theme_override_fonts/font = ExtResource("2_a584j")
 theme_override_font_sizes/font_size = 32
-theme_override_styles/normal = SubResource("StyleBoxTexture_it5w8")
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
+[node name="TextureRect" type="TextureRect" parent="Content" unique_id=309009835]
+layout_mode = 0
+offset_left = 745.0
+offset_top = 339.2222
+offset_right = 3945.0
+offset_bottom = 1619.2222
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_4bm68")
+
 [node name="head" type="TextureRect" parent="Content" unique_id=174668654]
 layout_mode = 0
-offset_left = 897.77783
-offset_top = 448.33328
-offset_right = 1537.778
-offset_bottom = 1088.3333
+offset_left = 944.99994
+offset_top = 448.55554
+offset_right = 1585.0002
+offset_bottom = 1088.5555
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("4_aghym")
 stretch_mode = 3
 
 [node name="Nextindicator" type="TextureRect" parent="Content" unique_id=820911710]
 layout_mode = 0
-offset_left = 1777.2222
-offset_top = 699.44446
-offset_right = 1937.2222
-offset_bottom = 859.4445
+offset_left = 1990.3334
+offset_top = 693.8888
+offset_right = 2150.3335
+offset_bottom = 853.88885
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("5_05lse")
 
@@ -122,10 +116,10 @@ anchor_left = 0.57100004
 anchor_top = 0.52500004
 anchor_right = 0.57100004
 anchor_bottom = 0.52500004
-offset_left = -107.066895
-offset_top = 144.44437
-offset_right = 493.92566
-offset_bottom = 272.44437
+offset_left = -18.066895
+offset_top = 199.88788
+offset_right = 582.92566
+offset_bottom = 327.88788
 
 [node name="option1" type="Button" parent="Content/Options" unique_id=1772340160]
 layout_mode = 2
@@ -200,10 +194,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 61.111084
-offset_top = 183.88837
-offset_right = 667.22217
-offset_bottom = 323.88837
+offset_left = 152.33337
+offset_top = 227.22131
+offset_right = 755.66675
+offset_bottom = 325.888
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)
@@ -222,10 +216,10 @@ anchor_left = 0.564
 anchor_top = 0.78700006
 anchor_right = 0.564
 anchor_bottom = 0.78700006
-offset_left = -79.15564
-offset_top = -55.156433
-offset_right = 130.28882
-offset_bottom = -20.156433
+offset_left = -87.26672
+offset_top = 6.2874146
+offset_right = 122.177734
+offset_bottom = 41.287415
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)
 theme_override_fonts/font = ExtResource("2_a584j")
 theme_override_font_sizes/font_size = 32
@@ -250,10 +244,10 @@ theme_override_font_sizes/font_size = 32
 
 [node name="SureButton" type="Button" parent="Content/Naming" unique_id=1412565744]
 layout_mode = 0
-offset_left = 202.77792
-offset_top = 92.77771
-offset_right = 586.77795
-offset_bottom = 171.11102
+offset_left = 179.33342
+offset_top = 65.33329
+offset_right = 571.33344
+offset_bottom = 115.33329
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)
 theme_override_colors/font_focus_color = Color(0.16078432, 0.06666667, 0, 1)
 theme_override_colors/font_pressed_color = Color(0.16078432, 0.06666667, 0, 1)
@@ -281,10 +275,10 @@ anchor_left = 1.383
 anchor_top = -1.4130001
 anchor_right = 1.383
 anchor_bottom = -1.4130001
-offset_left = -238.55052
-offset_top = -31.100548
-offset_right = 238.67169
-offset_bottom = 31.121773
+offset_left = -154.99493
+offset_top = -24.545044
+offset_right = 322.2273
+offset_bottom = 37.677277
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.69411767, 0.06666667, 0, 1)
@@ -301,10 +295,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 69.44446
-offset_top = 115.55505
-offset_right = 348.88892
-offset_bottom = 308.88837
+offset_left = 47.0
+offset_top = 164.55463
+offset_right = 326.44446
+offset_bottom = 357.88794
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)

@@ -3,7 +3,8 @@
 		{
 			"normal": "res://art/face/主角_说话.png",
 			"sleep_normal":	"res://art/face/主角_sleep_normal.png",
-			"sleep_normal_surprised":"res://art/face/主角_sleep_surprise.png"
+			"sleep_normal_surprised":"res://art/face/主角_sleep_surprise.png",
+			"normal_surprised":"res://art/face/主角_惊讶.png"
 		},
 	
 	"Mike":

@@ -15,13 +15,13 @@
 [ext_resource type="PackedScene" uid="uid://dpt4j14odlit6" path="res://sence/tscn的文件/tree.tscn" id="12_wgmub"]
 [ext_resource type="PackedScene" uid="uid://byqrdyyltjub" path="res://sence/tscn的文件/west_canteen.tscn" id="12_wwxmc"]
 [ext_resource type="PackedScene" uid="uid://co4mj1jptn8mo" path="res://sence/tscn的文件/auto_change_scene_area.tscn" id="13_wgmub"]
-[ext_resource type="PackedScene" uid="uid://betgqbyoqeybt" path="res://sence/tscn的文件/sun_light.tscn" id="14_wwxmc"]
 [ext_resource type="Texture2D" uid="uid://d3lutn5cgntpq" path="res://art/飘的粒子特效.png" id="17_0tnlh"]
 [ext_resource type="PackedScene" uid="uid://og38lr5rmvyr" path="res://sence/tscn的文件/round_head_tree.tscn" id="18_huwti"]
 [ext_resource type="PackedScene" uid="uid://bea121cyqgx2p" path="res://sence/tscn的文件/dialog_warning_area.tscn" id="19_rorcv"]
 [ext_resource type="PackedScene" uid="uid://dxpeqre7pt364" path="res://sence/tscn的文件/big_bush.tscn" id="21_chknc"]
 [ext_resource type="PackedScene" uid="uid://cmv0qjg3b5atx" path="res://sence/tscn的文件/basketball_court.tscn" id="21_u007t"]
 [ext_resource type="PackedScene" uid="uid://dw7abahg0pmx0" path="res://sence/tscn的文件/bird_spawn.tscn" id="22_u007t"]
+[ext_resource type="PackedScene" uid="uid://be2nviv1n2cfv" path="res://ForecourtSun/ForecourtSun.tscn" id="22_xeuj4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nwij7"]
 texture = ExtResource("2_wga3p")
@@ -327,6 +327,7 @@ shape = SubResource("RectangleShape2D_vkqoe")
 position = Vector2(-512, -478)
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="." unique_id=39568049]
+process_mode = 3
 top_level = true
 z_index = 3
 material = SubResource("CanvasItemMaterial_huwti")
@@ -339,9 +340,6 @@ randomness = 1.0
 visibility_rect = Rect2(-10000, -5675, 20000, 20000)
 local_coords = true
 process_material = SubResource("ParticleProcessMaterial_chknc")
-
-[node name="SunLight" parent="." unique_id=1123450457 instance=ExtResource("14_wwxmc")]
-position = Vector2(4635, -1664)
 
 [node name="RandomNPCSpawner6" parent="." unique_id=955745451 instance=ExtResource("10_4gqjp")]
 position = Vector2(2739, -2439)
@@ -502,6 +500,10 @@ warning_dialog = [{
 [node name="CollisionShape2D" type="CollisionShape2D" parent="DialogWarningArea3" unique_id=1998178017]
 position = Vector2(80, -2)
 shape = SubResource("RectangleShape2D_yddip")
+
+[node name="ForecourtSun" parent="." unique_id=327875070 instance=ExtResource("22_xeuj4")]
+position = Vector2(3055, -1503)
+energy = 0.44
 
 [editable path="AutoChangeSceneArea"]
 [editable path="DialogWarningArea"]

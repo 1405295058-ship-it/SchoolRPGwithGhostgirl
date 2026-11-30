@@ -22,13 +22,13 @@ func _ready() -> void:
 		active_the_blocker()
 	else:
 		disable_the_blocker()
-func active_the_blocker():
+func active_the_blocker() -> void:
 	enabled = true
-	$CollisionArea/CollisionShape2D.disabled = false
-func disable_the_blocker():
-	enabled = false
-	$CollisionArea/CollisionShape2D.disabled = true
+	$CollisionArea/CollisionShape2D.set_deferred("disabled", false)
 
+func disable_the_blocker() -> void:
+	enabled = false
+	$CollisionArea/CollisionShape2D.set_deferred("disabled", true)
 
 
 func _on_area_2d_body_entered(body: Node2D) -> void:

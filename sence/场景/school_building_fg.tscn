@@ -616,6 +616,7 @@ layer_1/tile_data = PackedInt32Array(-983021, 6, 0, -982994, 6, 0, -982967, 6, 0
 position = Vector2(3969, -1599)
 
 [node name="GPUParticles2D" type="GPUParticles2D" parent="Player" unique_id=1353609272]
+process_mode = 3
 top_level = true
 z_index = 3
 material = SubResource("CanvasItemMaterial_0455o")
@@ -641,7 +642,7 @@ position = Vector2(7, 139)
 shape = SubResource("RectangleShape2D_45ruq")
 
 [node name="Marker2D" type="Marker2D" parent="." unique_id=107701552]
-position = Vector2(14033, -166)
+position = Vector2(1201, 805)
 
 [node name="PointLight2D" type="PointLight2D" parent="." unique_id=250173228]
 y_sort_enabled = true
@@ -1055,7 +1056,7 @@ gender = 1
 on_class_seat_id = "class_chair_09"
 
 [node name="BasicImportantNPC" parent="." unique_id=1328910849 instance=ExtResource("25_2o7ax")]
-position = Vector2(-2258, 228)
+position = Vector2(1226, -1628)
 npc_data = ExtResource("31_ekqyo")
 on_class_seat_id = "class_chair_05"
 

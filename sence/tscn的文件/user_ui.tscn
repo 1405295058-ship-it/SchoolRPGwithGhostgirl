@@ -154,10 +154,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -776.92303
-offset_top = -667.6923
-offset_right = 1783.0769
-offset_bottom = 1892.3076
+offset_left = -1022.3077
+offset_top = -884.6154
+offset_right = 2817.6924
+offset_bottom = 2955.3845
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(0.4, 0.4)
@@ -166,8 +166,10 @@ texture = ExtResource("1_63agc")
 [node name="CharacterBagLine" type="TextureRect" parent="BackGround" unique_id=609195229]
 visible = false
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 638.4614
+offset_top = 598.07697
+offset_right = 3198.4614
+offset_bottom = 3158.077
 texture = ExtResource("2_f361o")
 
 [node name="TextureRect" type="TextureRect" parent="BackGround/CharacterBagLine" unique_id=2091548297]
@@ -338,8 +340,10 @@ script = ExtResource("10_slen8")
 [node name="MissionBagLine" type="TextureRect" parent="BackGround" unique_id=1368860856]
 visible = false
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 619.2308
+offset_top = 582.6924
+offset_right = 3179.2307
+offset_bottom = 3142.6924
 texture = ExtResource("11_vyjxb")
 
 [node name="MainMission" type="Label" parent="BackGround/MissionBagLine" unique_id=308533114]
@@ -495,6 +499,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_q4fcb")
 theme_override_styles/hover = SubResource("StyleBoxFlat_8akce")
 
 [node name="SettingsLine" type="TextureRect" parent="BackGround" unique_id=1639180424]
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5

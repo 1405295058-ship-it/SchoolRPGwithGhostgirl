@@ -1,4 +1,38 @@
 {
+	"start_dream_01":[
+					{
+						"speaker":"player",
+						"text": "这里是哪啊？",
+						"emotion": "normal_surprised"
+					},
+					{
+						"speaker":"player",
+						"text": "怎么什么都看不见啊喂。",
+						"emotion": "normal_surprised"
+					},
+					{
+						"speaker":"player",
+						"text": "身上怎么还穿的校服啊？",
+						"emotion": "normal_surprised"
+					}
+				],
+		"start_dream_02":[
+					{
+						"speaker":"player",
+						"text": "咦？",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"player",
+						"text": "前面似乎有微弱的亮光诶。",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"player",
+						"text": "不管了，跟过去看看吧。",
+						"emotion": "normal"
+					}
+				],
 	"intro_0_01":[
 					{
 						"speaker":"Selena",

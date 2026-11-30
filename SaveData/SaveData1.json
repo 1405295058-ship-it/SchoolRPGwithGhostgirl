@@ -5,9 +5,13 @@
 	},
 	"dialog_box": {
 		"known_speakers": {
-			"Mom": true
+			"Alice": true,
+			"Evelyn": true,
+			"Mike": true,
+			"Mom": true,
+			"player": true
 		},
-		"player_name": ""
+		"player_name": "Alvin"
 	},
 	"gamestate_manager": {
 		"cg_played_once": {},
@@ -15,6 +19,53 @@
 			"BoyAccommodationGF": {},
 			"CenterCampus": {},
 			"Forecourt": {
+				"Forecast_to_TeachingAreaGF": {
+					"entries": [
+						{
+							"change": {
+								"enable": true
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						}
+					],
+					"group": "ChangeSceneArea"
+				},
+				"Forecourt_center_blocker1": {
+					"entries": [
+						{
+							"change": {
+								"enable": true
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						},
+						{
+							"change": {
+								"enable": false
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						}
+					],
+					"group": "ProgressBlocker"
+				},
+				"Forecourt_schooldoor_blocker3": {
+					"entries": [
+						{
+							"change": {
+								"enable": true
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						}
+					],
+					"group": "ProgressBlocker"
+				},
 				"Forecourt_schooldoor_blocker4": {
 					"entries": [
 						{
@@ -31,6 +82,14 @@
 							"quest_name": "开学",
 							"temporary_scope": "none",
 							"time_condition": {}
+						},
+						{
+							"change": {
+								"enable": false
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
 						}
 					],
 					"group": "ProgressBlocker"
@@ -39,18 +98,14 @@
 					"entries": [
 						{
 							"change": {
-								"facing_dir": [
-									0.0,
-									1.0
-								],
-								"position": [
-									-1828.0,
-									2663.0
-								],
-								"visible": true
+								"following": {
+									"enable": true,
+									"target_ID": "player",
+									"target_group": "player"
+								}
 							},
 							"quest_name": "开学",
-							"temporary_scope": "state",
+							"temporary_scope": "none",
 							"time_condition": {}
 						}
 					],
@@ -59,7 +114,25 @@
 			},
 			"Home_player_room": {},
 			"MainMenu": {},
-			"TeachingAreaGF": {}
+			"TeachingAreaGF": {
+				"npc_Mike": {
+					"entries": [
+						{
+							"change": {
+								"following": {
+									"enable": true,
+									"target_ID": "player",
+									"target_group": "player"
+								}
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						}
+					],
+					"group": "NPC"
+				}
+			}
 		}
 	},
 	"inventory_manager": {
@@ -87,18 +160,18 @@
 				"unlock_quest": ""
 			},
 			"开学": {
-				"current_state": 1,
+				"current_state": 3,
 				"objective_progress": {},
 				"quest_progress_status": 2,
 				"unlock_quest": "不对劲！"
 			}
 		}
 	},
-	"save_time": "2026-11-27 08:48:42",
+	"save_time": "2026-11-29 19:59:23",
 	"scene_manager": {
 		"player_position": [
-			-2294.0,
-			2899.0
+			-1210.0,
+			226.0
 		],
 		"scene_id": "Forecourt"
 	},

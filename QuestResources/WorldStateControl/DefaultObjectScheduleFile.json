@@ -11,12 +11,6 @@
 							"visible": true,
 							"position": [-535.0, 1983.0],
 							"facing_dir": [0, 1]
-						},
-						{
-							"scene": "TeachingAreaGF",
-							"visible": true,
-							"position": [820.0, 460.0],
-							"facing_dir": [-1, 0]
 						}
 					]
 				},
@@ -30,12 +24,6 @@
 							"visible": true,
 							"position": [-535.0, 1983.0],
 							"facing_dir": [0, 1]
-						},
-						{
-							"scene": "TeachingAreaGF",
-							"visible": true,
-							"position": [1200.0, 800.0],
-							"facing_dir": [0, -1]
 						}
 					]
 				}

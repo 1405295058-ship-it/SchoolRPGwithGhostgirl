@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://dfe1nqdh7mvst" path="res://art/主菜单/标题.png" id="9_hbh78"]
 [ext_resource type="PackedScene" uid="uid://ccqxf2bucy3l0" path="res://sence/tscn的文件/main_menu_ui.tscn" id="10_1t7fq"]
 [ext_resource type="Texture2D" uid="uid://chs7kqfi74c3r" path="res://art/女主之光.png" id="10_evj56"]
+[ext_resource type="PackedScene" path="res://ForecourtSun/ForecourtSun.tscn" id="12_m508u"]
 
 [sub_resource type="Animation" id="Animation_ht236"]
 length = 0.001
@@ -724,5 +725,11 @@ offset_left = -570.0
 offset_top = -1585.0
 offset_right = -570.0
 offset_bottom = -1585.0
+
+[node name="ForecourtSun" parent="." unique_id=1860087341 instance=ExtResource("12_m508u")]
+process_mode = 3
+position = Vector2(3160, 6258)
+energy = 0.3
+light_color = Color(0.6949587, 0.82520086, 0.9834934, 1)
 
 [editable path="CgDirector"]

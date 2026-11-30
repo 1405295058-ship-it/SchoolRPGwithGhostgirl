@@ -1,6 +1,6 @@
 extends Node
 
-
+var is_loading_game := false
 var save_data:Dictionary
 
 var save_data_slot_path:= {
@@ -65,15 +65,20 @@ func load_game(slot_id:String):
 func get_new_game_data():
 	save_data = read_json_file("res://SaveData/NewGameData.json")
 
-func call_manager(is_new_game:= false):
-	print("开始call manager")
+func call_manager(is_new_game := false):
+	if is_loading_game:
+		return
+
+	is_loading_game = true
 	QuestManager.load_save_data(save_data)
 	NewGamestateManager.load_save_data(save_data)
 	TimeManager.load_save_data(save_data)
 	DailyRoutineManager.load_save_data(save_data)
 	InventoryManager.load_save_data(save_data)
 	DialogBox.load_save_data(save_data)
-	set_up_scene(save_data, is_new_game)
+
+	await set_up_scene(save_data, is_new_game)
+	is_loading_game = false
 	
 func set_up_scene(save_data:Dictionary,is_new_game:=false):
 	print("开始set up cg")
@@ -81,7 +86,7 @@ func set_up_scene(save_data:Dictionary,is_new_game:=false):
 	interapt_cg()
 	await SceneManager.load_save_data(save_data)
 	if is_new_game:
-		EventBus.a_quest_state_finished.emit("开学", "1")
+		EventBus.a_quest_state_finished.emit("梦境", "1")
 	await FadeLayer.fade_in(3)
 	
 	NormalStateUi.refresh_after_load()

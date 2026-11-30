@@ -59,7 +59,9 @@ func interact(_player: Node) -> void:
 	if dialog_result.is_empty():
 		push_error("%s 的 dialog_result 为空" % ID)
 		return
-
+	
+	AudioManager.play_sfx("start_dialog")
+	
 	DialogBox.start_dialog(
 		dialog_result.get("dialog_list", []),
 		default_dialog,

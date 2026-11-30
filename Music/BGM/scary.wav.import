@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://cnlgfnshm8bju"
-path="res://.godot/imported/intro 音效.wav-b7b4e3fb6c1796dee138fa220f5fb7d7.sample"
+uid="uid://vs4pkskcvjxy"
+path="res://.godot/imported/scary.wav-b57f40283c2b542fd0623bbdad87ad6b.sample"
 
 [deps]
 
-source_file="res://script/intro 音效.wav"
-dest_files=["res://.godot/imported/intro 音效.wav-b7b4e3fb6c1796dee138fa220f5fb7d7.sample"]
+source_file="res://Music/BGM/scary.wav"
+dest_files=["res://.godot/imported/scary.wav-b57f40283c2b542fd0623bbdad87ad6b.sample"]
 
 [params]
 

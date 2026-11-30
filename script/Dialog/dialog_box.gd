@@ -50,6 +50,7 @@ func _process(_delta):
 
 func player_input():
 	if Input.is_action_just_pressed("Interaction") or Input.is_action_just_pressed("left_click") :
+		AudioManager.play_sfx("dialog_click")
 		if tween and tween.is_running():
 			tween.kill()
 			$Content/dialog.visible_ratio = 1

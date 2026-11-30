@@ -5,9 +5,16 @@
 							{
 								"quest_progress_data" : 
 													{
-																"开学": 
+																"梦境":
 															{
 																"quest_progress_status" : 2,
+																"current_state": 1,
+																"objective_progress": {},
+																"unlock_quest":"开学"
+															},
+																"开学": 
+															{
+																"quest_progress_status" : 0,
 																"current_state": 1,
 																"objective_progress": {},
 																"unlock_quest":"不对劲！"

@@ -11,7 +11,7 @@
 			"Mom": true,
 			"player": true
 		},
-		"player_name": "e"
+		"player_name": "Alvin"
 	},
 	"gamestate_manager": {
 		"cg_played_once": {},
@@ -34,6 +34,14 @@
 				},
 				"Forecourt_center_blocker1": {
 					"entries": [
+						{
+							"change": {
+								"enable": true
+							},
+							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						},
 						{
 							"change": {
 								"enable": false
@@ -72,7 +80,7 @@
 								]
 							},
 							"quest_name": "开学",
-							"temporary": false,
+							"temporary_scope": "none",
 							"time_condition": {}
 						},
 						{
@@ -88,22 +96,6 @@
 				},
 				"npc_Mike": {
 					"entries": [
-						{
-							"change": {
-								"facing_dir": [
-									0.0,
-									1.0
-								],
-								"position": [
-									-1828.0,
-									2663.0
-								],
-								"visible": true
-							},
-							"quest_name": "开学",
-							"temporary": true,
-							"time_condition": {}
-						},
 						{
 							"change": {
 								"following": {
@@ -175,11 +167,11 @@
 			}
 		}
 	},
-	"save_time": "2026-11-27 08:47:46",
+	"save_time": "2026-11-29 19:59:24",
 	"scene_manager": {
 		"player_position": [
-			-1335.0,
-			-804.0
+			-1210.0,
+			226.0
 		],
 		"scene_id": "Forecourt"
 	},

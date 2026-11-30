@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://be2nviv1n2cfv"]
+
+[ext_resource type="Shader" uid="uid://dxsyxmsh6bixg" path="res://ForecourtSun/forecourt_sun.gdshader" id="1_shader"]
+[ext_resource type="Texture2D" uid="uid://du1w2awmv02dc" path="res://ForecourtSun/cloud_masks.png" id="2_masks"]
+[ext_resource type="Script" uid="uid://dw5ypx2i7t76" path="res://ForecourtSun/forecourt_sun.gd" id="3_driver"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sun"]
+resource_local_to_scene = true
+shader = ExtResource("1_shader")
+shader_parameter/cloud_masks = ExtResource("2_masks")
+shader_parameter/sun_color = Color(0.7099876, 0.624507, 0.3866392, 1)
+shader_parameter/energy = 0.6
+shader_parameter/ambient_color = Color(1, 1, 1, 1)
+shader_parameter/cloud_time = 0.0
+shader_parameter/frequency = 3.0000000447036
+
+[node name="ForecourtSun" type="Node2D" unique_id=111834603]
+process_mode = 3
+z_index = 100
+script = ExtResource("3_driver")
+
+[node name="Capture" type="BackBufferCopy" parent="." unique_id=1641267137]
+copy_mode = 2
+
+[node name="Sunlight" type="ColorRect" parent="." unique_id=909037038]
+material = SubResource("ShaderMaterial_sun")
+offset_left = -10020.0
+offset_top = -8402.0
+offset_right = 4980.0
+offset_bottom = 4398.0
+mouse_filter = 2

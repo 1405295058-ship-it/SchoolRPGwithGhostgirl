@@ -1,4 +1,34 @@
 {
+	"梦境" :
+		{
+			"type": "main",
+			
+			"quest_states":
+				{
+					"1":
+						{
+							"quest_description":"你在一片黑暗中醒来，身上穿着你的校服。正在你不知道该怎么办的时候，前面出现了一道光，似乎在指引着你前进。",
+							"time_condition":
+																	{
+																		
+																	},
+							"objective" : 	[
+												{
+													"text":"往光亮的方向前进吧。",
+													"target_id":"dream",
+													"in_code":"arrive_dream",
+													"target_amount": 1,
+													
+												}
+								
+											]
+							
+						},
+				}
+			
+			
+		},
+
 	"开学" :
 		{
 			"type": "main",
@@ -11,7 +41,7 @@
 																	{
 																		
 																	},
-													"time_hint":"现在不是时候，等到中午的时候再去找Mike把。",
+							"time_hint":"现在不是时候，等到中午的时候再去找Mike把。",
 							"objective" : 	[
 												{
 													"text":"和Mike打声招呼",

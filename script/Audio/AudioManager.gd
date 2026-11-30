@@ -6,19 +6,34 @@ extends Node2D
 @onready var sfx_root = $SFXRoot
 
 var music_path = {
-	&"Before_Fade":"res://Music/BGM/Before Fade.wav"
+	&"Before_Fade":"res://Music/BGM/Before Fade.wav",
+	&"Scary":"res://Music/BGM/scary.wav",
+	&"incect":"res://Music/蝉叫声.ogg"
 }
 
 var SFX = {
 	&"Main_menu_Start_sound":{
 								"path":"res://Music/BGM/intro 音效.wav",
-								"allow_overlap":false
+								"allow_overlap":false,
+								"volume_db": 0
 								},
 	&"Start_game":{
 						"path":"res://Music/SFC/start game sound effect.wav",
-						"allow_overlap":false
+						"allow_overlap":false,
+						"volume_db": -3.0
+					},
+	&"dialog_click":{
+						"path":"res://Music/SFC/click_001-converted.wav",
+						"allow_overlap":false,
+						"volume_db": -10.0
+					},
+	&"start_dialog":{
+						"path":"res://Music/SFC/start_dialog.wav",
+						"allow_overlap":false,
+						"volume_db": -5.0
 					}
 }
+
 
 var music_requests = {
 	
@@ -158,6 +173,7 @@ func play_sfx(sound_name: StringName) -> void:
 	var player := AudioStreamPlayer.new()
 	player.stream = stream
 	player.bus = &"SFX"
+	player.volume_db = config.get("volume_db", 0.0) # 新增
 	sfx_root.add_child(player)
 
 	if not allow_overlap:
@@ -170,4 +186,18 @@ func play_sfx(sound_name: StringName) -> void:
 	)
 
 	player.play()	
+
+func apply_world_change(change:Dictionary):
+	if change.has("music_name"):
+		var music_name = change["music_name"]
+		var priority = change.get("priority",0)
+		var loop = change.get("loop",true)
+		request_music(music_name,priority,loop)
+"""
+{
+	"music_name":xxx,
+	"priority":10 int,
+	"loop": false
+}
+"""
 	

@@ -781,7 +781,6 @@ position = Vector2(2, -73)
 shape = SubResource("CircleShape2D_hqtel")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2052846057]
-position = Vector2(-1, -141)
 zoom = Vector2(0.5, 0.5)
 limit_left = -10068
 limit_top = -7061

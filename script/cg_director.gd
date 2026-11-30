@@ -168,6 +168,12 @@ func play_cg_music(music_name:String,priority:int,loop:bool):
 		
 func play_sfx(sound_name:String):
 	AudioManager.play_sfx(sound_name)
+
+func stop_play_music():
+	AudioManager.stop_bgm()
+
+func play_envir_bgm(music_name:String):
+	AudioManager.play_environ_music(music_name)
 #{
 #							"scene": ["Home_player_room"],
 #							"group":"CGDirector",

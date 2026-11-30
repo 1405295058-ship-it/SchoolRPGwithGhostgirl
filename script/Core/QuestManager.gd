@@ -148,15 +148,30 @@ func update_quest_state(quest_name):
 	if not quest_data[quest_name]["quest_states"].has(quest_state_str):
 		quest_progress_data [quest_name]["quest_progress_status"] = quest_progress_status.finished
 		check_if_track_quest_finish(quest_name)
+		
 		if quest_progress_data[quest_name]["unlock_quest"] != "":
-			var unlock_quest = quest_progress_data [quest_name]["unlock_quest"]
-			if quest_data[unlock_quest].has("active_method"):
-				quest_progress_data [unlock_quest]["quest_progress_status"] = quest_progress_status.unlock
-			else:
-				quest_progress_data [unlock_quest]["quest_progress_status"] = quest_progress_status.active
+					var next_quest: String = quest_progress_data[quest_name]["unlock_quest"]
+					var auto_activated := false
+
+					if next_quest != "":
+						if quest_data[next_quest].has("active_method"):
+							quest_progress_data[next_quest]["quest_progress_status"] = quest_progress_status.unlock
+						else:
+							quest_progress_data[next_quest]["quest_progress_status"] = quest_progress_status.active
+							auto_activated = true
+					
+					
+					apply_after_quest_finish(quest_name)
+					
+					
+					if auto_activated:
+						var first_state := str(quest_progress_data[next_quest]["current_state"])
+						EventBus.a_quest_state_finished.emit(next_quest, first_state)
+
+		return
 		#这里是结束任务
 		await FadeLayer.fade_out(0.5)
-		apply_after_quest_finish(quest_name)
+		await apply_after_quest_finish(quest_name)
 		await FadeLayer.fade_in(0.5)
 		return
 	ending_a_quest_state(quest_name,quest_state_str)

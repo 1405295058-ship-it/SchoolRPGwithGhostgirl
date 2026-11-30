@@ -1,4 +1,29 @@
 {
+	"梦境": {
+									"quest_states": {
+												
+										
+										"1": [
+												{
+											"scene": ["Home_player_room"],
+											"object_ID": "CGDirector",
+											"group":"CGDirector",
+											"action": {
+												
+														"play_animation":
+																{
+																	"anim_name":"Start_dream"
+																}
+														}
+												},	
+											
+											]
+												
+										
+										
+													}
+			},
+
 	"开学": {
 		"quest_states": {
 						"1": [
