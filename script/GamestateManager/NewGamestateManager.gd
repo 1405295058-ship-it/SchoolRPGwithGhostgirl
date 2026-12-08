@@ -26,6 +26,7 @@ var quest_world_resolver = QuestWorldResolver.new()
 var record_operator = RecordOperator.new()
 var scene_applyer = SceneApplyer.new()
 
+var is_playing_cg := false
 func _ready() -> void:
 	default_object_schedule  = read_json_file(DEFAULT_OBJECT_SCHEDULE_PATH)
 	event_state = read_json_file(EVENT_STATE_PATH)
@@ -36,16 +37,18 @@ func _ready() -> void:
 	EventBus.scene_changed.connect(on_scene_changed)
 	EventBus.unlocked_quest_world_should_apply.connect(on_quest_unlocked)
 	EventBus.a_quest_finished.connect(on_quest_finished)
+	EventBus.start_play_cg.connect(on_cg_start_play)
+	EventBus.end_play_cg.connect(on_cg_stop_play)
 #======================================================================================
 func on_scene_changed():
-	refresh_scene_state()
+	set_up_scene()
 	
 func on_time_changed(_current_week_period:String,_current_day_period:String):
-	refresh_scene_state()
+	set_up_scene()
 
 func on_quest_finished(quest_name:String):
 	record_operator. clear_temporary_changes(quest_name, "quest")
-	refresh_scene_state()
+	set_up_scene()
 
 func on_quest_unlocked(quest_name: String) -> void:
 	print("解锁任务：", quest_name)
@@ -69,10 +72,17 @@ func on_new_quest_state_entered(quest_name, quest_state):
 	
 	
 	scene_applyer.apply_change(changes, get_tree().current_scene)
+
+func on_cg_start_play():
+	is_playing_cg = true
+func on_cg_stop_play(_anim_name):
+	is_playing_cg = false
 	
 #======================================================================================
 
 func set_up_scene():
+	if not can_refresh_scene():
+		return
 	refresh_scene_state()
 	
 func set_up_modules():
@@ -81,6 +91,7 @@ func set_up_modules():
 	record_operator.set_up_operator(current_changed_record)
 
 func refresh_scene_state():
+	
 	var scene_id = get_tree().current_scene.scene_id
 	
 	var schedule_change = schedule_resolver.resolve_schedule(scene_id, TimeManager.current_week_period, TimeManager.current_day_period)
@@ -110,6 +121,12 @@ func get_save_data()-> Dictionary:
 		"current_changed_record": current_changed_record.duplicate(true),
 		"cg_played_once": cg_played_once.duplicate(true)
 	}	
+
+func can_refresh_scene()->bool:
+	if is_playing_cg:
+		return false
+	
+	return true
 
 func read_json_file(file_path: String) -> Dictionary:
 	# 1. 检查文件是否存在。

@@ -46,7 +46,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.23333333),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [Vector2(-1038, 789), Vector2(-1038, 168.16998)]
+"values": [Vector2(-1038, 789), Vector2(-1038, 118.465)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_4bm68"]
@@ -69,7 +69,7 @@ anchor_bottom = 0.5
 offset_left = -2312.5
 offset_top = -710.8333
 offset_right = 87.5
-offset_bottom = 89.168396
+offset_bottom = 89.16803
 grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(1.5, 1.5)
@@ -82,44 +82,43 @@ autowrap_mode = 2
 
 [node name="TextureRect" type="TextureRect" parent="Content" unique_id=309009835]
 layout_mode = 0
-offset_left = 745.0
-offset_top = 339.2222
-offset_right = 3945.0
-offset_bottom = 1619.2222
+offset_left = 420.3333
+offset_top = 4.555542
+offset_right = 4820.3335
+offset_bottom = 2504.5557
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("3_4bm68")
 
 [node name="head" type="TextureRect" parent="Content" unique_id=174668654]
 layout_mode = 0
-offset_left = 944.99994
-offset_top = 448.55554
-offset_right = 1585.0002
-offset_bottom = 1088.5555
+offset_left = 1050.3333
+offset_top = 479.88885
+offset_right = 1690.3335
+offset_bottom = 1119.8889
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("4_aghym")
 stretch_mode = 3
 
 [node name="Nextindicator" type="TextureRect" parent="Content" unique_id=820911710]
 layout_mode = 0
-offset_left = 1990.3334
-offset_top = 693.8888
-offset_right = 2150.3335
-offset_bottom = 853.88885
+offset_left = 1949.0
+offset_top = 727.2221
+offset_right = 2109.0
+offset_bottom = 887.22217
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("5_05lse")
 
 [node name="Options" type="VBoxContainer" parent="Content" unique_id=1318554286]
-visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.57100004
 anchor_top = 0.52500004
 anchor_right = 0.57100004
 anchor_bottom = 0.52500004
-offset_left = -18.066895
-offset_top = 199.88788
-offset_right = 582.92566
-offset_bottom = 327.88788
+offset_left = 24.599854
+offset_top = 242.55463
+offset_right = 625.5924
+offset_bottom = 370.55463
 
 [node name="option1" type="Button" parent="Content/Options" unique_id=1772340160]
 layout_mode = 2
@@ -194,10 +193,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 152.33337
-offset_top = 227.22131
-offset_right = 755.66675
-offset_bottom = 325.888
+offset_left = 180.0
+offset_top = 265.10272
+offset_right = 754.66675
+offset_bottom = 363.7694
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)
@@ -205,7 +204,6 @@ theme_override_constants/line_spacing = 8
 theme_override_fonts/font = ExtResource("2_a584j")
 theme_override_font_sizes/font_size = 32
 text = "what"
-horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="Naming" type="Label" parent="Content" unique_id=2049171296]
@@ -216,10 +214,10 @@ anchor_left = 0.564
 anchor_top = 0.78700006
 anchor_right = 0.564
 anchor_bottom = 0.78700006
-offset_left = -87.26672
-offset_top = 6.2874146
-offset_right = 122.177734
-offset_bottom = 41.287415
+offset_left = 2.0666504
+offset_top = 34.287476
+offset_right = 211.51111
+offset_bottom = 69.287476
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)
 theme_override_fonts/font = ExtResource("2_a584j")
 theme_override_font_sizes/font_size = 32
@@ -295,10 +293,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = 47.0
-offset_top = 164.55463
-offset_right = 326.44446
-offset_bottom = 357.88794
+offset_left = 163.0
+offset_top = 195.22131
+offset_right = 442.44446
+offset_bottom = 388.55463
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_colors/font_color = Color(0.16078432, 0.06666667, 0, 1)

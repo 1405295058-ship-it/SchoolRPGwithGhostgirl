@@ -108,11 +108,11 @@ layout_mode = 2
 
 [node name="TimeShowerWatch" type="TextureRect" parent="." unique_id=983239146]
 self_modulate = Color(1, 1, 1, 0.56078434)
-offset_left = 50.0
-offset_top = 50.0
-offset_right = 1490.0
-offset_bottom = 1170.0
-scale = Vector2(0.4, 0.4)
+offset_left = 92.00001
+offset_top = 107.00001
+offset_right = 1532.0
+offset_bottom = 1227.0
+scale = Vector2(0.33, 0.33)
 texture = ExtResource("5_6lgae")
 
 [node name="Date" type="Label" parent="TimeShowerWatch" unique_id=1091642540]
@@ -196,6 +196,7 @@ offset_left = 107.0
 offset_top = 141.0
 offset_right = 427.0
 offset_bottom = 301.0
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("6_p61a1")
 
 [node name="dialog" type="Label" parent="SkipTip" unique_id=1877808225]

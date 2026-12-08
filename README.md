@@ -25,6 +25,8 @@ The project is led by Litong Fang, with the inventory system developed by HaoYu 
 
 ![Night Scene](docs/image/NightBasketball.png)
 
+![NightLightEffect](docs/image/NightLight.png)
+
 ### Teaching Building
 
 ![Teaching Building](docs/image/TeachingArea.png)

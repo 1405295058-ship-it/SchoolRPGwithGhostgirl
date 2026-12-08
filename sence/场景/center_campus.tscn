@@ -6,7 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://ve8vs07djsq2" path="res://art/CenterCampus/中心活动中心摆件.png" id="3_nwij7"]
 [ext_resource type="Texture2D" uid="uid://dqsol6gd4ukn5" path="res://art/校门和1层/垃圾桶.png" id="4_7o3bm"]
 [ext_resource type="PackedScene" uid="uid://hg6a6anlh4cb" path="res://sence/tscn的文件/center_tree.tscn" id="4_wga3p"]
-[ext_resource type="Texture2D" uid="uid://cs8dxdjjim1r1" path="res://art/校门和1层/灌木丛1.png" id="5_liy8w"]
+[ext_resource type="Texture2D" uid="uid://8yc0kw35l10h" path="res://art/校门和1层/灌木丛1.png" id="5_liy8w"]
 [ext_resource type="Texture2D" uid="uid://bbfajpx6f0pbt" path="res://art/校门和1层/亮红树丛.png" id="6_6xq7a"]
 [ext_resource type="PackedScene" uid="uid://crf1w5euf8otp" path="res://sence/tscn的文件/light.tscn" id="6_nwij7"]
 [ext_resource type="Texture2D" uid="uid://cffk72hev45q0" path="res://art/校门和1层/红树丛.png" id="7_1e82p"]
@@ -503,7 +503,8 @@ shape = SubResource("RectangleShape2D_yddip")
 
 [node name="ForecourtSun" parent="." unique_id=327875070 instance=ExtResource("22_xeuj4")]
 position = Vector2(3055, -1503)
-energy = 0.44
+energy = 0.5
+light_color = Color(0.54509807, 0.49803922, 0.41568628, 1)
 
 [editable path="AutoChangeSceneArea"]
 [editable path="DialogWarningArea"]

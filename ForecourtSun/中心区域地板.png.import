@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwqjswerk0u55"
-path="res://.godot/imported/草地.png-a5babc2d4b43e0192b1e61274c681756.ctex"
+uid="uid://b20sbu3ulqsj6"
+path="res://.godot/imported/中心区域地板.png-c2c10262d2ec71d47004b9ba834b2ab9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/校门和1层/草地.png"
-dest_files=["res://.godot/imported/草地.png-a5babc2d4b43e0192b1e61274c681756.ctex"]
+source_file="res://ForecourtSun/中心区域地板.png"
+dest_files=["res://.godot/imported/中心区域地板.png-c2c10262d2ec71d47004b9ba834b2ab9.ctex"]
 
 [params]
 

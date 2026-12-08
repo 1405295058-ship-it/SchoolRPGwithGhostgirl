@@ -31,7 +31,12 @@ var SFX = {
 						"path":"res://Music/SFC/start_dialog.wav",
 						"allow_overlap":false,
 						"volume_db": -5.0
-					}
+					},
+	&"bird_fly":{
+					"path":"res://Music/SFC/birdfly.wav",
+						"allow_overlap":false,
+						"volume_db": 0.0
+				}
 }
 
 

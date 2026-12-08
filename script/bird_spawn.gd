@@ -68,7 +68,7 @@ func get_direction_animation_name() -> String:
 func progress_fly():
 	if is_fly:
 		return
-	
+	AudioManager.play_sfx("bird_fly")
 	is_fly = true
 	is_in_animation = false
 	animated_sprite.play("fly")

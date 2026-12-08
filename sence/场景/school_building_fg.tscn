@@ -8,8 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://dco0jj2gmga36" path="res://art/校门和1层/DEPU.png" id="6_jb8ok"]
 [ext_resource type="Texture2D" uid="uid://gawof8fta5g8" path="res://art/校门和1层/教学楼走廊1.png" id="7_k0es1"]
 [ext_resource type="Texture2D" uid="uid://sl3rjd0emyn5" path="res://art/校门和1层/校门围栏.png" id="8_6okq0"]
-[ext_resource type="Texture2D" uid="uid://cs8dxdjjim1r1" path="res://art/校门和1层/灌木丛1.png" id="9_2cbcf"]
-[ext_resource type="Texture2D" uid="uid://bwqjswerk0u55" path="res://art/校门和1层/草地.png" id="10_f1uqa"]
+[ext_resource type="Texture2D" uid="uid://8yc0kw35l10h" path="res://art/校门和1层/灌木丛1.png" id="9_2cbcf"]
 [ext_resource type="Texture2D" uid="uid://da8s0x6y665p" path="res://art/一楼窗子实验.png" id="11_ds1ru"]
 [ext_resource type="Texture2D" uid="uid://caq2bhc2moxds" path="res://art/TeachingArea的摆件.png" id="12_iu1r4"]
 [ext_resource type="Texture2D" uid="uid://gglsem7frjxo" path="res://art/校门和1层/楼梯.png" id="13_kfib1"]
@@ -334,14 +333,6 @@ texture_region_size = Vector2i(320, 320)
 0:0/0 = 0
 0:0/0/y_sort_origin = 100
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fuspy"]
-texture = ExtResource("10_f1uqa")
-texture_region_size = Vector2i(160, 160)
-0:0/0 = 0
-1:0/0 = 0
-2:0/0 = 0
-3:0/0 = 0
-
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xl5ya"]
 texture = ExtResource("11_ds1ru")
 texture_region_size = Vector2i(160, 160)
@@ -410,7 +401,6 @@ tile_size = Vector2i(160, 160)
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_3dc60")
 sources/4 = SubResource("TileSetAtlasSource_l08o2")
-sources/5 = SubResource("TileSetAtlasSource_fuspy")
 sources/1 = SubResource("TileSetAtlasSource_dt2p3")
 sources/3 = SubResource("TileSetAtlasSource_betk0")
 sources/2 = SubResource("TileSetAtlasSource_3iawp")

@@ -164,14 +164,20 @@
 				"objective_progress": {},
 				"quest_progress_status": 2,
 				"unlock_quest": "不对劲！"
+			},
+			"梦境": {
+				"current_state": 2,
+				"objective_progress": {},
+				"quest_progress_status": 3,
+				"unlock_quest": "开学"
 			}
 		}
 	},
-	"save_time": "2026-11-29 19:59:24",
+	"save_time": "2026-12-01 04:31:02",
 	"scene_manager": {
 		"player_position": [
-			-1210.0,
-			226.0
+			-1310.0,
+			1628.0
 		],
 		"scene_id": "Forecourt"
 	},

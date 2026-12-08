@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://og38lr5rmvyr"]
 
-[ext_resource type="Texture2D" uid="uid://bijdwm3tmc4cf" path="res://art/round_head_tree.png" id="1_dy350"]
+[ext_resource type="Texture2D" uid="uid://ce3lbh02v4ftr" path="res://art/round_head_tree.png" id="1_dy350"]
 [ext_resource type="Script" uid="uid://bhgm4w24l6lxu" path="res://script/tree.gd" id="1_wqbnx"]
 [ext_resource type="Texture2D" uid="uid://2eqk7lywssqq" path="res://art/园树影子.png" id="3_be2vg"]
 [ext_resource type="Texture2D" uid="uid://dtbmic57l86fy" path="res://art/园树叶子.png" id="3_quj1y"]

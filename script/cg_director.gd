@@ -172,6 +172,9 @@ func play_sfx(sound_name:String):
 func stop_play_music():
 	AudioManager.stop_bgm()
 
+func cg_refresh_scene():
+	NewGamestateManager.refresh_scene_state()
+
 func play_envir_bgm(music_name:String):
 	AudioManager.play_environ_music(music_name)
 #{
