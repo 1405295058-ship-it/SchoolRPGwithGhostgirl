@@ -1,9 +1,9 @@
-[gd_scene load_steps=3 format=3 uid="uid://dbofbso8yog8b"]
+[gd_scene format=3 uid="uid://dbofbso8yog8b"]
 
 [ext_resource type="Texture2D" uid="uid://d1j7pboosjgog" path="res://art/UI/任务UIobjective完成括号.png" id="1_qhpf4"]
 [ext_resource type="FontFile" uid="uid://ccbttyuoii471" path="res://art/UI/VonwaonBitmap-16px.ttf" id="2_sgpd2"]
 
-[node name="FinishBlockinNormalQuestUI" type="Control"]
+[node name="FinishBlockinNormalQuestUI" type="Control" unique_id=1066044827]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -11,14 +11,14 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=165108325]
 layout_mode = 0
 offset_right = 320.0
 offset_bottom = 320.0
 scale = Vector2(0.4, 0.4)
 texture = ExtResource("1_qhpf4")
 
-[node name="objectives" type="Label" parent="."]
+[node name="objectives" type="Label" parent="." unique_id=211948561]
 layout_mode = 1
 anchors_preset = -1
 offset_left = 147.0

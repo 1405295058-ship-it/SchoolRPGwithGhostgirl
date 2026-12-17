@@ -10,7 +10,8 @@ var state_machine: NPCStateMachine
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
-
+@onready var navigation_agent: NavigationAgent2D = \
+	get_node_or_null("NavigationAgent2D")
 
 func _ready() -> void:
 	call_deferred("set_up_state_machine")

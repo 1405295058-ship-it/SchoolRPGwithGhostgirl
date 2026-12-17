@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://btq2bojhyy5ey"]
+[gd_scene format=3 uid="uid://btq2bojhyy5ey"]
 
 [ext_resource type="Script" uid="uid://snqc0xttnu5o" path="res://script/table.gd" id="1_fuyhv"]
 [ext_resource type="Texture2D" uid="uid://bd5k6fraap063" path="res://art/校门和1层/桌子.png" id="2_lb2yp"]
@@ -28,7 +28,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_67vji")
 }],
-"loop": true,
+"loop": 1,
 "name": &"down",
 "speed": 5.0
 }, {
@@ -36,7 +36,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_jry6c")
 }],
-"loop": true,
+"loop": 1,
 "name": &"left",
 "speed": 5.0
 }, {
@@ -44,7 +44,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_bhh2s")
 }],
-"loop": true,
+"loop": 1,
 "name": &"right",
 "speed": 5.0
 }, {
@@ -52,21 +52,21 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_64sdq")
 }],
-"loop": true,
+"loop": 1,
 "name": &"up",
 "speed": 5.0
 }]
 
-[node name="Table" type="StaticBody2D" groups=["table"]]
+[node name="Table" type="StaticBody2D" unique_id=815048232 groups=["table"]]
 z_index = 1
 y_sort_enabled = true
 script = ExtResource("1_fuyhv")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1501826037]
 position = Vector2(0, -45)
 shape = SubResource("CircleShape2D_vjl2i")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1214865254]
 z_index = 1
 y_sort_enabled = true
 position = Vector2(0, 1)

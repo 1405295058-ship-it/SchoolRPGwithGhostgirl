@@ -36,3 +36,8 @@ sprite_frames = ExtResource("4_ib1et")
 animation = &"on_class_animation"
 frame_progress = 0.26487592
 offset = Vector2(0, -146.28)
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=886324796]
+path_desired_distance = 3.0
+target_desired_distance = 3.0
+debug_enabled = true

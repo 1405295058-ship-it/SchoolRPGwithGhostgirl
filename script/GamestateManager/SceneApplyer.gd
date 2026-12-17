@@ -13,7 +13,7 @@ func apply_change(changes:Array, current_scene:Node):
 			continue
 		
 		if object.has_method("apply_world_change"):
-			object.apply_world_change(change["change"])
+			object.apply_world_change(change["change"],find_object_in_scene.bind(current_scene))
 		else:
 			push_error("这个object没有接口：", object_id)
 				

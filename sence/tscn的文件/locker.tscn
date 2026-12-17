@@ -1,22 +1,22 @@
-[gd_scene load_steps=3 format=3 uid="uid://44yf4ail1lmm"]
+[gd_scene format=3 uid="uid://44yf4ail1lmm"]
 
 [ext_resource type="Texture2D" uid="uid://dqo2i52jcdrsh" path="res://art/校门和1层/Locker.png" id="1_upnlh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hrdys"]
 size = Vector2(1596, 115)
 
-[node name="Locker" type="Node2D"]
+[node name="Locker" type="Node2D" unique_id=268868349]
 z_index = 1
 y_sort_enabled = true
 
-[node name="Locker" type="Sprite2D" parent="."]
+[node name="Locker" type="Sprite2D" parent="." unique_id=1796758330]
 z_index = 1
 y_sort_enabled = true
 texture = ExtResource("1_upnlh")
 offset = Vector2(0, -211.845)
 
-[node name="collision" type="StaticBody2D" parent="."]
+[node name="collision" type="StaticBody2D" parent="." unique_id=475950278]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="collision"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="collision" unique_id=245705884]
 position = Vector2(0, -32.5)
 shape = SubResource("RectangleShape2D_hrdys")

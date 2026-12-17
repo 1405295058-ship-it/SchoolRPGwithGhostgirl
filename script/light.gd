@@ -15,7 +15,7 @@ func update_light():
 		"lunch_time":
 			close_light()
 		"dinner_time":
-			open_light()
+			close_light()
 		"morning":	
 			close_light()
 			

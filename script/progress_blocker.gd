@@ -37,7 +37,7 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body.is_in_group("player"):
 		DialogBox.start_dialog([], warning_dialog)
 
-func apply_world_change(change:Dictionary):
+func apply_world_change(change:Dictionary,find_object: Callable):
 	if change.has("warning_dialog_change"):
 		warning_dialog = change["warning_dialog_change"]
 	if change.has("enable"):

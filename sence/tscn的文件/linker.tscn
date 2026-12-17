@@ -26,7 +26,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ypj26")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idel_down",
 "speed": 5.0
 }, {
@@ -34,7 +34,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_ukcjk")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idel_left",
 "speed": 5.0
 }, {
@@ -42,7 +42,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_pvb13")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idel_right",
 "speed": 5.0
 }, {
@@ -50,7 +50,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_e1e37")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idel_up",
 "speed": 5.0
 }]

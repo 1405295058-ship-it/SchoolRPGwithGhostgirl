@@ -419,12 +419,9 @@ tracks/2/path = NodePath(".")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.100000024, 4),
-"transitions": PackedFloat32Array(1, 1, 1),
+"times": PackedFloat32Array(0.100000024, 4),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
-"args": [],
-"method": &"ban_fast_forward"
-}, {
 "args": [1.0],
 "method": &"cg_fade_in"
 }, {

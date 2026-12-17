@@ -11,6 +11,11 @@ func _init(
 
 
 func enter(data: Dictionary) -> void:
+	npc.velocity = Vector2.ZERO
+	
 	var anim_name: String = data.get("anim_name", "")
 
-	npc.play_animation(anim_name)
+	if not npc.play_animation(anim_name):
+		npc.change_npc_state(&"idle",{})
+		
+	

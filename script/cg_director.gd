@@ -13,7 +13,7 @@ var played_once = {}
 var can_skipping := true
 var is_skipping := false
 var normal_speed := 1.0
-var skip_speed := 10.0
+var skip_speed := 5.0
 
 func _ready() -> void:
 	cg_dialog_database = load_file_from_json(cg_dialog_database_path)
@@ -158,7 +158,7 @@ func interrupt_cg(anim_name) -> void:
 
 	EventBus.end_play_cg.emit(anim_name)
 
-func apply_world_change(change:Dictionary):
+func apply_world_change(change:Dictionary,find_object: Callable):
 	if change.has("play_animation"):
 		var anim_name = change["play_animation"].get("anim_name","")
 		play_animation(anim_name, true)
@@ -171,6 +171,9 @@ func play_sfx(sound_name:String):
 
 func stop_play_music():
 	AudioManager.stop_bgm()
+	
+func cg_change_environment_color(target_color:String):
+	EnvironmentLayer.cg_change_color(target_color)
 
 func cg_refresh_scene():
 	NewGamestateManager.refresh_scene_state()

@@ -10,10 +10,25 @@
 										"change": 
 													{
 															"visible": true,
-															"position":[-1828.0, 2663.0],
+															"position":[-1227.0, 1517.0],
 															"facing_dir":[0,1]
 													}
 									},
+									{
+										"scene": ["Forecourt"],
+										"object_ID": "Forecourt_center_blocker1",
+										"group":"ProgressBlocker",
+										"change": {
+													
+													"enable": true
+													
+												}
+									},
+				
+								],
+							"2":
+								[
+									
 									{
 										"scene": ["Forecourt"],
 										"object_ID": "Forecourt_schooldoor_blocker4",
@@ -23,7 +38,7 @@
 																				[
 																					{
 																						"speaker":"player",
-																						"text": "Mike在门口，要不要去和他打个招呼？",
+																						"text": "(已经无法回头了。)",
 																						"emotion": "normal"
 																					}
 																				],
@@ -31,20 +46,16 @@
 										
 													}
 									},	
-				
-				
-								],
-							"2":
-								[
+									
 									{
-										"scene": ["Forecourt","TeachingAreaGF"],
+										"scene": ["Forecourt"],
 										"object_ID": "npc_Mike",
 										"group":"NPC",
 										"change": 
 												{
 								
-												"following":{
-														"enable":true,
+												"move_to":{
+														"target_position":[-5110.0,-1158.0],
 														"target_ID":"player",
 														"target_group":"player"
 															}
@@ -73,16 +84,6 @@
 									},
 									{
 										"scene": ["Forecourt"],
-										"object_ID": "Forecourt_center_blocker1",
-										"group":"ProgressBlocker",
-										"change": {
-													
-													"enable": true
-													
-												}
-									},
-									{
-										"scene": ["Forecourt"],
 										"object_ID": "Forecast_to_TeachingAreaGF",
 										"group":"ChangeSceneArea",
 										"change": 
@@ -91,11 +92,7 @@
 													"enable": true
 													
 												}
-									}
-									
-								],
-								"3":
-								[
+									},
 									{
 										"scene": ["Forecourt"],
 										"object_ID": "Forecourt_center_blocker1",
@@ -106,6 +103,10 @@
 													
 												}
 									},
+								],
+								"3":
+								[
+									
 									
 								]
 					

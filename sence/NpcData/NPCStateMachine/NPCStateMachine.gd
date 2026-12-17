@@ -22,6 +22,7 @@ func register_all_states() -> void:
 	add_state(&"background_idle",BackgroundIdleState.new(npc,self))
 	add_state(&"on_class_state",OnClassState.new(npc,self))
 	add_state(&"idle_animation",IdleAnimationState.new(npc,self))
+	add_state(&"move_to",MoveTo.new(npc,self))
 func add_state(
 	state_name: StringName,
 	state: NPCState

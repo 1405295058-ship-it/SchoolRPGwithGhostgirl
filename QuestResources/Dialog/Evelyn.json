@@ -6,7 +6,7 @@
 		{
 			"quest_states":
 			{
-				"2" :
+				"1" :
 				[
 					{
 						"talk_state": "start",
@@ -14,29 +14,117 @@
 						[
 							{
 								"speaker":"Evelyn",
-								"text":"哈喽呀，你是来报道的吗。",
+								"text":"还有这张表，在这里签你名字，Mike。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Mike",
+								"text":"怎么这么多！？",
+								"emotion":"surprised",
+								"reveal_name":"Mike"
+							},
+							{
+								"speaker":"Mike",
+								"text":"我这是要入党了吗？",
+								"emotion":"surprised"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"喊你签你就签嘛。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Alice",
+								"text":"哈哈哈。",
+								"emotion":"smiling"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"诶，同学，你也是3班的吗？",
+								"emotion":"look_player"
+							},
+							
+						],
+						"options":
+						[
+							{
+								"text": "是的。",
+								"next": "yes"
+							},
+							{
+								"text": "额，我好像不是",
+								"next": "no"
+							}
+							
+						]
+						
+					},
+					{
+						"talk_state":"no",
+						"dialog":
+						[
+							{
+								"speaker":"Evelyn",
+								"text":"哦，那你一定是2班的吧。",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Evelyn",
-								"text":"看你这样子一定就是了吧。",
+								"text":"2班在隔壁签到哦。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"player",
+								"text":"...额",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Evelyn",
-								"text":"你们都叫什么名字呀？",
+								"text":"怎么不去呀？",
 								"emotion":"normal"
 							}
 							
 						],
-						"naming":
-						{
-							"next":"666"
-						}
+						"options":
+							[
+								{
+									"text": "额，刚刚记错了，我好像是3班的。",
+									"next": "yes"
+								}
+							],
 						
 					},
 					{
-						"talk_state": "666",
+						"talk_state":"yes",
+						"dialog":
+						[
+							{
+								"speaker":"Evelyn",
+								"text":"那正好呀，一起来和这个同学填登记表吧",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"马上哈，先给你签个到。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"你叫什么名字呀？",
+								"emotion":"normal"
+							},
+							
+							
+							
+						],
+						"naming":
+							{
+								"next":"end"
+							}
+						
+					},
+					{
+						"talk_state": "end",
 						"dialog":
 						[
 							{
@@ -56,55 +144,85 @@
 							},
 							{
 								"speaker":"Evelyn",
-								"text":"这是个好名字呀！",
+								"text":"这名字还挺好听的。",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Evelyn",
-								"text":"你呢？",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Mike",
-								"text":"哦，我是王Mike",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Evelyn",
-								"text":"ok，找到了！",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Evelyn",
-								"text":"欢迎来到3班!",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Evelyn",
-								"text":"我是你的班主任Evelyn。",
+								"text":"我叫Evelyn。",
 								"emotion":"normal",
 								"reveal_name":"Evelyn"
 							},
-							
 							{
 								"speaker":"Evelyn",
-								"text":"然后旁边这位是副班开心小唐",
-								"emotion":"normal"
+								"text":"是你的班主任。",
+								"emotion":"normal",
 							},
 							{
-								"speaker":"Alice",
-								"text":"哈喽！",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Alice",
-								"text":"我是你们的副班小唐Alice。",
+								"speaker":"Evelyn",
+								"text":"然后旁边这位是副班Alice",
 								"emotion":"normal",
 								"reveal_name":"Alice"
 							},
 							{
+								"speaker":"Alice",
+								"text":"哈喽呀！你也可以叫我小唐。",
+								"emotion":"normal"
+							},
+							{
 								"speaker":"Evelyn",
-								"text":"我看看哈，接下来你们先去把行李放了。",
+								"text":"好了，接下来继续填表吧。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Mike",
+								"text":"嘞里，笔。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"你快点写，就你写最久。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Mike",
+								"text":"哎呀，快了。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"player",
+								"text":"(家庭住址……紧急联系人……)",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"player",
+								"text":"(写写写。。。。。。)",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Mike",
+								"text":"Ok了！写完了！",
+								"emotion":"surprised"
+							},
+							{
+								"speaker":"player",
+								"text":"我也是。",
+								"emotion":"normal",
+								
+							},
+							{
+								"speaker":"Mike",
+								"text":"哟！？还写挺快。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"Ok， 交给我就好了。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"Evelyn",
+								"text":"接下来你们先去寝室放行李吧。",
 								"emotion":"normal"
 							},
 							{
@@ -116,116 +234,45 @@
 								"speaker":"Evelyn",
 								"text":"你们知道男寝怎么走吧。",
 								"emotion":"normal"
-							}
-						
-						],
-						"options":
-						[
-							{
-								"text": "知道",
-								"next": "end"
 							},
 							{
-								"text": "啊啊啊，不知道呀，我新来的。",
-								"next": "ask_location"
-							}
-							
-						]
-					},
-					{
-						"talk_state": "ask_location",
-						"dialog":
-						[
-							{
-								"speaker":"Evelyn",
-								"text":"哦，我以为你们以前也是德普的呢，",
+								"speaker":"Mike",
+								"text":"包的。",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Evelyn",
-								"text":"沿着这条路直走，走到那个大广场左转就到啦。",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Evelyn",
-								"text":"听懂了吗？",
-								"emotion":"normal"
-							}
-						],
-						"options":
-						[
-							{
-								"text": "什么什么，再说一遍呢？",
-								"next": "ask_location2"
-							},
-							{
-								"text": "听懂了。",
-								"next": "end"
-							}
-						]
-					},
-					{
-						"talk_state": "ask_location2",
-						"dialog":
-						[
-							{
-								"speaker":"Evelyn",
-								"text":"行吧，那我再讲一遍。",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Evelyn",
-								"text":"沿着这条路直走，走到那个大广场左转就到啦。",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Evelyn",
-								"text":"听懂了吗？",
-								"emotion":"normal"
-							}
-						],
-						"options":
-						[
-							{
-								"text": "什么什么，再说一遍呢？",
-								"next": "ask_location2"
-							},
-							{
-								"text": "听懂了。",
-								"next": "end"
-							}
-						]
-					},
-					{
-						"talk_state": "end",
-						"dialog":
-						[
-							{
-								"speaker":"Evelyn",
-								"text":"好的好的，那班会见哦。",
+								"text":"你真知道吗？我还是讲一嘴吧，直走左转就行。",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Alice",
-								"text":"哦对了，你们俩是一个房间的。",
+								"text":"对了，你们是一个寝室的。",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Alice",
-								"text":"房间号是3106",
+								"text":"寝室号是3106.",
 								"emotion":"normal"
 							},
 							{
 								"speaker":"Mike",
-								"text":"Ok!!!!",
+								"text":"哟这么巧！",
 								"emotion":"normal"
 							},
+							{
+								"speaker":"Mike",
+								"text":"行，走吧{player},跟我来。",
+								"emotion":"normal"
+							},
+							{
+								"speaker":"player",
+								"text":"行",
+								"emotion":"normal"
+							}
 							
 						],
-						"end":
-						[
-
-						]
+						"end": []
 					}
 				]
 			}

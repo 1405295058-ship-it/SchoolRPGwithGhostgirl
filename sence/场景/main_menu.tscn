@@ -63,7 +63,7 @@ tracks/0/path = NodePath(".")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0.13333334, 0.19999999, 1.0666667, 1.8, 2.5333333, 4.1, 59),
+"times": PackedFloat32Array(0.13333334, 0.19999999, 1.0666667, 1.8, 2.5333333, 4.9333334, 59),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
 "values": [{
 "args": [],
@@ -384,6 +384,18 @@ tracks/12/keys = {
 "update": 0,
 "values": [1.94]
 }
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("../PointLight2D4:energy")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.59]
+}
 
 [sub_resource type="Animation" id="Animation_1t7fq"]
 resource_name = "star move"
@@ -447,7 +459,7 @@ tracks/4/keys = {
 "times": PackedFloat32Array(0, 1, 18),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [0.0, 1.0, 1.0]
+"values": [0.0, 1.6, 1.6]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
@@ -459,7 +471,7 @@ tracks/5/keys = {
 "times": PackedFloat32Array(0, 1, 18),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [0.0, 1.0, 1.0]
+"values": [0.0, 1.6, 1.6]
 }
 tracks/6/type = "value"
 tracks/6/imported = false
@@ -471,7 +483,7 @@ tracks/6/keys = {
 "times": PackedFloat32Array(0, 1, 18),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [0.0, 1.0, 1.0]
+"values": [0.0, 1.6, 1.6]
 }
 tracks/7/type = "value"
 tracks/7/imported = false
@@ -483,7 +495,7 @@ tracks/7/keys = {
 "times": PackedFloat32Array(0, 1, 18),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [0.0, 1.0, 1.0]
+"values": [0.0, 1.6, 1.6]
 }
 tracks/8/type = "value"
 tracks/8/imported = false
@@ -544,6 +556,18 @@ tracks/12/keys = {
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
 "values": [1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11, 1.94, 0.11]
+}
+tracks/13/type = "value"
+tracks/13/imported = false
+tracks/13/enabled = true
+tracks/13/path = NodePath("../PointLight2D4:energy")
+tracks/13/interp = 1
+tracks/13/loop_wrap = true
+tracks/13/keys = {
+"times": PackedFloat32Array(0, 4.133333, 6.66, 10.793333, 14.212908, 18.346241),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [2.59, 1.59, 2.59, 1.59, 2.59, 1.59]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_evj56"]
@@ -679,9 +703,10 @@ texture = ExtResource("8_ht236")
 
 [node name="PointLight2D4" type="PointLight2D" parent="CanvasLayer" unique_id=1710171645]
 z_index = 5
-position = Vector2(1016, -2351)
-scale = Vector2(0.4862059, 0.44184127)
-color = Color(0.9975626, 0.9011383, 0.5708758, 1)
+position = Vector2(322.00006, -2288)
+scale = Vector2(2.7267857, 0.3517857)
+color = Color(0.8093004, 0.5809314, 0.1616992, 1)
+energy = 1.59
 range_layer_min = -5
 range_layer_max = 5
 texture = ExtResource("8_ht236")
@@ -728,7 +753,8 @@ offset_bottom = -1585.0
 
 [node name="ForecourtSun" parent="." unique_id=1860087341 instance=ExtResource("12_m508u")]
 position = Vector2(3160, 6258)
-energy = 0.3
-light_color = Color(0.6949587, 0.82520086, 0.9834934, 1)
+playback_speed = 0.85
+energy = 0.5
+light_color = Color(0.7382102, 0.8022791, 0.90934557, 1)
 
 [editable path="CgDirector"]

@@ -25,7 +25,8 @@
 		{
 			"normal":"res://art/face/开心小唐.png",
 			"angry":"res://art/face/生气小唐.png",
-			"display_name":"开心小唐"
+			"smiling":"res://art/face/微笑小唐.png",
+			"display_name":"小唐"
 		},
 	"Big_Alice":
 		{
@@ -45,6 +46,7 @@
 	"Evelyn":
 		{
 			"normal":"res://art/face/Evelyn.png",
+			"look_player":"res://art/face/Evelyn_look_player.png",
 			"display_name":"Evelyn"
 		},
 	"Joy":

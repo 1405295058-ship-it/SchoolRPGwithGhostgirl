@@ -116,19 +116,58 @@
 					},
 					{
 						"speaker":"Mom",
-						"text": "高中生活要开始了，好好珍惜这宝贵的时光吧。",
+						"text": "你知道你是3班的吧。",
 						"emotion": "normal"
 					},
 					{
 						"speaker":"player",
-						"text": "好的。",
+						"text": "我知道啊妈， 你说几百遍了。",
 						"emotion": "normal"
 					},
+					{
+						"speaker":"Mom",
+						"text": "还不是怕你记不到， 马上都成高中生了还这么不让人省心。",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"player",
+						"text": "好了好了，知道了，我得赶紧去报道了。",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"Mom",
+						"text": "行吧，你自己心里有数。",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"Mom",
+						"text": "好好享受高中的时光吧，一但过去可就再也没有了哦。",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"Mom",
+						"text": "想当年我和你爸。。。",
+						"emotion": "normal"
+					},
+					{
+						"speaker":"player",
+						"text": "行了行了， 走了啊",
+						"emotion": "normal"
+					}
+					
+				],
+	"intro_1_03":[
+					
 					{
 						"speaker":"player",
 						"text": "(高中生活开始了，希望能平安度过吧。)",
 						"emotion": "normal"
 					},
+					{
+						"speaker":"player",
+						"text": "(话说我是3班的吧，在哪里呢？)",
+						"emotion": "normal"
+					}
 				],
 	"get_up_01":[
 					{

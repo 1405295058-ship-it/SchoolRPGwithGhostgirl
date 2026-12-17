@@ -192,7 +192,7 @@ func play_sfx(sound_name: StringName) -> void:
 
 	player.play()	
 
-func apply_world_change(change:Dictionary):
+func apply_world_change(change:Dictionary,find_object: Callable):
 	if change.has("music_name"):
 		var music_name = change["music_name"]
 		var priority = change.get("priority",0)

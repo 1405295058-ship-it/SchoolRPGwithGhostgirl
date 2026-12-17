@@ -1,7 +1,7 @@
 {
 	"can_load": true,
 	"daily_routine_manager": {
-		"current_step": 3
+		"current_step": 5
 	},
 	"dialog_box": {
 		"known_speakers": {
@@ -26,6 +26,14 @@
 								"enable": true
 							},
 							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						},
+						{
+							"change": {
+								"enable": true
+							},
+							"quest_name": "不对劲！",
 							"temporary_scope": "none",
 							"time_condition": {}
 						}
@@ -94,6 +102,34 @@
 					],
 					"group": "ProgressBlocker"
 				},
+				"npc_Evelyn": {
+					"entries": [
+						{
+							"change": {
+								"facing_dir": [
+									0.0,
+									1.0
+								],
+								"position": [
+									1319.0,
+									-1105.0
+								],
+								"visible": true
+							},
+							"quest_name": "不对劲！",
+							"temporary_scope": "none",
+							"time_condition": {
+								"day_period": [
+									"lunch_time"
+								],
+								"week_period": [
+									"monday"
+								]
+							}
+						}
+					],
+					"group": "NPC"
+				},
 				"npc_Mike": {
 					"entries": [
 						{
@@ -105,6 +141,18 @@
 								}
 							},
 							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						},
+						{
+							"change": {
+								"following": {
+									"enable": false,
+									"target_ID": "player",
+									"target_group": "player"
+								}
+							},
+							"quest_name": "不对劲！",
 							"temporary_scope": "none",
 							"time_condition": {}
 						}
@@ -126,6 +174,18 @@
 								}
 							},
 							"quest_name": "开学",
+							"temporary_scope": "none",
+							"time_condition": {}
+						},
+						{
+							"change": {
+								"following": {
+									"enable": false,
+									"target_ID": "player",
+									"target_group": "player"
+								}
+							},
+							"quest_name": "不对劲！",
 							"temporary_scope": "none",
 							"time_condition": {}
 						}
@@ -156,13 +216,13 @@
 			"不对劲！": {
 				"current_state": 1,
 				"objective_progress": {},
-				"quest_progress_status": 0,
+				"quest_progress_status": 1,
 				"unlock_quest": ""
 			},
 			"开学": {
-				"current_state": 3,
+				"current_state": 4,
 				"objective_progress": {},
-				"quest_progress_status": 2,
+				"quest_progress_status": 3,
 				"unlock_quest": "不对劲！"
 			},
 			"梦境": {
@@ -173,16 +233,16 @@
 			}
 		}
 	},
-	"save_time": "2026-12-01 04:31:01",
+	"save_time": "2026-12-09 07:30:05",
 	"scene_manager": {
 		"player_position": [
-			-1310.0,
-			1628.0
+			-1192.0,
+			-3229.0
 		],
 		"scene_id": "Forecourt"
 	},
 	"time_manager": {
-		"current_day_period": "lunch_time",
-		"current_week_period": "sunday"
+		"current_day_period": "dinner_time",
+		"current_week_period": "monday"
 	}
 }

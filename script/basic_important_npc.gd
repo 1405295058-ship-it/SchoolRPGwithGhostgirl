@@ -111,7 +111,7 @@ func refresh_quest_hint() -> void:
 	var quest_status = QuestManager.get_hint_type_by_object_id(ID)
 	$QuestHintMarker.update_hint_mark(quest_status)
 
-func apply_world_change(change:Dictionary):
+func apply_world_change(change:Dictionary,find_object: Callable)->void:
 	if change.has("position"):
 		var position = Vector2(change["position"][0],change["position"][1])
 		global_position = position
@@ -134,6 +134,30 @@ func apply_world_change(change:Dictionary):
 		else:
 			var data = {}
 			change_npc_state("idle",data)
+	if change.has("move_to"):
+		var move_data = change["move_to"]
+		var position_arr= move_data.get("target_position",[0,0])
+		var target_position = Vector2(position_arr[0],position_arr[1])
+		var wait_target:Node2D
+		if move_data.has("target_ID"):
+			wait_target = find_object.call(
+				move_data["target_ID"],
+				move_data["target_group"]
+			) as Node2D
+			
+			if not is_instance_valid(wait_target):
+				push_error("MoveTo: 找不到等待对象")
+				return
+		
+		var data = {
+			"target_position":target_position,
+			"wait_target":wait_target,
+			"wait_distance": move_data.get("wait_distance", 500.0),
+			"resume_distance": move_data.get("resume_distance", 400.0)
+		}
+		
+		change_npc_state(&"move_to", data)
+		
 #var data:Dictionary ={
 #			"follow_group":target_group,
 #			"target_ID":target_ID

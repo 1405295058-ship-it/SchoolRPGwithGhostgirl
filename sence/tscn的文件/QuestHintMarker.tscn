@@ -1,4 +1,4 @@
-[gd_scene load_steps=13 format=3 uid="uid://t3f272navsri"]
+[gd_scene format=3 uid="uid://t3f272navsri"]
 
 [ext_resource type="Script" uid="uid://ctej0b1vepwqf" path="res://script/QuestHintMarker.gd" id="1_4nikl"]
 [ext_resource type="Texture2D" uid="uid://2acwfcdhk22p" path="res://art/UI/Unlocked_quest_hint.png" id="2_tiqp3"]
@@ -42,7 +42,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_t0in3")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 5.0
 }]
@@ -84,20 +84,18 @@ _data = {
 &"RESET": SubResource("Animation_uend7")
 }
 
-[node name="QuestHintMarker" type="Node2D"]
+[node name="QuestHintMarker" type="Node2D" unique_id=1524774985]
 script = ExtResource("1_4nikl")
 
-[node name="UnlockedQuestHint" type="AnimatedSprite2D" parent="."]
+[node name="UnlockedQuestHint" type="AnimatedSprite2D" parent="." unique_id=1999754812]
 visible = false
 z_index = 5
 position = Vector2(0, 1)
 sprite_frames = SubResource("SpriteFrames_0321w")
 
-[node name="NextStateHint" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_tx88w")
-}
+[node name="NextStateHint" type="AnimationPlayer" parent="." unique_id=964948796]
+libraries/ = SubResource("AnimationLibrary_tx88w")
 
-[node name="NextStateHintSprite" type="Sprite2D" parent="."]
+[node name="NextStateHintSprite" type="Sprite2D" parent="." unique_id=1004598118]
 z_index = 5
 texture = ExtResource("3_ecfr2")

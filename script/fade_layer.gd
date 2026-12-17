@@ -8,7 +8,7 @@ var fade_tween:Tween
 
 func _ready() -> void:
 	
-
+	process_mode = Node.PROCESS_MODE_ALWAYS
 	black_rect.modulate.a = 0.0
 	black_rect.visible = false
 	

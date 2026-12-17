@@ -61,7 +61,7 @@ func play_random_idle_extra(generation: int) -> void:
 
 	var face_direction: String = npc.get_face_direction_name()
 	var effect_name := "breath"
-	var anim_name := "idle" + face_direction + "_" + effect_name
+	var anim_name := "idle_" + face_direction + "_" + effect_name
 
 	if npc.animated_sprite == null:
 		is_idle_extra_playing = false

@@ -9,129 +9,17 @@
 				"1" :
 				[
 					{
-						"talk_state":"time_no_right",
-						"dialog":
-						[
-							{
-								"speaker":"Mike",
-								"text":"你这么早过来干嘛？",
+								"speaker":"player",
+								"text":"他好像正在忙。",
 								"emotion":"normal"
-							},
-							{
-								"speaker":"Mike",
-								"text":"不是中午报道吗",
-								"emotion":"normal"
-							}
-							
-							
-						],
-						"end":[]
-						
-					},
+					}
+				],
+				"2" :
+				[
 					{
-						
-						
-						"talk_state": "start",
-						"dialog":
-						[
-							{
 								"speaker":"Mike",
-								"text":"哈喽哈喽",
-								"emotion":"surprised"
-							},
-							{
-								"speaker":"Mike",
-								"text":"你也来报道啦？！",
+								"text":"兄弟，跟我走包到的。",
 								"emotion":"normal"
-							},
-							
-						],
-						"options":
-						[
-							{
-								"text": "Mike！好久不见！",
-								"next": "ask_class"
-							},
-							{
-								"text": "你谁啊？",
-								"next": "introduction"
-							}
-						]
-					},
-					{
-						"talk_state": "ask_class",
-						"dialog":
-						[
-							{
-								"speaker":"Mike",
-								"text":"给你说，我刚看了一下我们班的名单。",
-								"emotion":"normal",
-								"reveal_name":"Mike"
-							},
-							{
-								"speaker":"Mike",
-								"text":"我们是一个班的诶！",
-								"emotion":"surprised"
-							},
-							{
-								"speaker":"Mike",
-								"text":"等会儿我们就一起去报道了撒。",
-								"emotion":"normal"
-							},
-							{
-								"speaker":"Mike",
-								"text":"走不走。",
-								"emotion":"normal"
-							}
-						
-						],
-						"options":
-						[
-							{
-								"text": "走吧",
-								"next": "end"
-							}
-							
-						]
-					},
-					{
-						"talk_state": "introduction",
-						"dialog":
-						[
-							{
-								"speaker":"Mike",
-								"text":"不是，一个暑假没见，你放假放傻了吗。",
-								"emotion":"surprised"
-							},
-							{
-								"speaker":"Mike",
-								"text":"我是你初中同学Mike啊,虽然不是一个班的，但是关系一直不错。（人机介绍）",
-								"emotion":"normal",
-								"reveal_name":"Mike"
-							}
-						],
-						"options":
-						[
-							{
-								"text": "好了好了，逗你玩的。确实好久没见了。",
-								"next": "ask_class"
-							},
-						]
-					},
-					{
-						"talk_state": "end",
-						"dialog":
-						[
-							{
-								"speaker":"Mike",
-								"text":"走！",
-								"emotion":"surprised"
-							}
-						],
-						"end":
-						[
-
-						]
 					}
 				]
 			}
